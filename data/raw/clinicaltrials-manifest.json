@@ -1,0 +1,16 @@
+{
+  "as_of": "2026-12-01",
+  "retrieved_at_utc": "2026-12-01T19:10:46.825867+00:00",
+  "query": "\"augmented reality\" OR \"mixed reality\" OR \"extended reality\" OR holographic OR neuronavigation",
+  "source": "https://clinicaltrials.gov/api/v2/studies",
+  "reported_total": 861,
+  "downloaded_records": 861,
+  "pages": [
+    {
+      "file": "clinicaltrials-001.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%22augmented+reality%22+OR+%22mixed+reality%22+OR+%22extended+reality%22+OR+holographic+OR+neuronavigation&format=json&pageSize=1000&countTotal=true",
+      "records": 861,
+      "sha256_uncompressed": "15a80ef4988108776f6c3c7fecedbd4e1b4fffc6ae47a062a8ecbbcc3d507e32"
+    }
+  ]
+}

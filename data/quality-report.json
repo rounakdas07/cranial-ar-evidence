@@ -1,0 +1,105 @@
+{
+  "as_of": "2026-12-01",
+  "pulled": 890,
+  "source_counts": {
+    "ClinicalTrials.gov": 861,
+    "ISRCTN": 29
+  },
+  "kept": 11,
+  "dropped": 879,
+  "drop_reasons_first_failure": {
+    "No cranial condition or application in title/conditions": 723,
+    "No AR/MR/XR application in title or intervention": 131,
+    "Healthy volunteer, training, phantom or cadaver focus": 4,
+    "No surgical planning or navigation application": 10,
+    "Study completion before 1 December 2021": 1,
+    "Non-operative therapy or rehabilitation": 9,
+    "Patient communication or consent focus": 1
+  },
+  "quality": {
+    "blank_primary_dates": 0,
+    "blank_last_updates": 0,
+    "missing_enrollment": 0,
+    "missing_country_lists": 2,
+    "exact_id_article_studies": 0,
+    "registry_results_studies": 0,
+    "status_checks": 5,
+    "publication_checks": 3,
+    "record_checks": 8,
+    "fresh_near_term_studies": 2,
+    "randomised_studies": 4
+  },
+  "random_seed": 20261201,
+  "random_kept_rows": [
+    {
+      "id": "NCT06516471",
+      "title": "The Evolution of Neuroendoscopy Guided by Head-mounted Mixed Reality Technique Navigation System in Neurosurgery",
+      "status": "NOT_YET_RECRUITING",
+      "primary_date": "2026-12",
+      "url": "https://clinicaltrials.gov/study/NCT06516471"
+    },
+    {
+      "id": "NCT07711457",
+      "title": "Application of Extended Reality (XR)-Assisted Computed Tomography (CT)-Guided Localization in Extracranial-intracranial (EC-IC) Bypass Surgery",
+      "status": "RECRUITING",
+      "primary_date": "2028-12-31",
+      "url": "https://clinicaltrials.gov/study/NCT07711457"
+    },
+    {
+      "id": "NCT06282224",
+      "title": "Application of Augmented Reality Neuronavigation in Transnasal Endoscopic Skull Base Surgery",
+      "status": "UNKNOWN",
+      "primary_date": "2025-01-11",
+      "url": "https://clinicaltrials.gov/study/NCT06282224"
+    },
+    {
+      "id": "NCT05269498",
+      "title": "Navigation Support With Mixed Reality With CORTEXPLORER MED",
+      "status": "COMPLETED",
+      "primary_date": "2023-06-01",
+      "url": "https://clinicaltrials.gov/study/NCT05269498"
+    },
+    {
+      "id": "NCT07468370",
+      "title": "Real Time Craniotomy Planning Using Mixed Reality",
+      "status": "NOT_YET_RECRUITING",
+      "primary_date": "2027-06",
+      "url": "https://clinicaltrials.gov/study/NCT07468370"
+    },
+    {
+      "id": "NCT07042048",
+      "title": "Placing External Ventricular Drains Using Assistive Augmented Reality or Image-Based Localization",
+      "status": "NOT_YET_RECRUITING",
+      "primary_date": "2025-12-31",
+      "url": "https://clinicaltrials.gov/study/NCT07042048"
+    },
+    {
+      "id": "NCT05776706",
+      "title": "Clinical Trial for the Validation of AR Based Neuronavigation System",
+      "status": "RECRUITING",
+      "primary_date": "2026-12-31",
+      "url": "https://clinicaltrials.gov/study/NCT05776706"
+    },
+    {
+      "id": "NCT06132139",
+      "title": "VisAR Augmented Reality Navigation of Ventriculostomy",
+      "status": "UNKNOWN",
+      "primary_date": "2025-05",
+      "url": "https://clinicaltrials.gov/study/NCT06132139"
+    },
+    {
+      "id": "NCT03921385",
+      "title": "Augmented Reality Enhanced Surgery: Use of Holographic Technology in Cranial and Spinal Surgery",
+      "status": "COMPLETED",
+      "primary_date": "2019-01-18",
+      "url": "https://clinicaltrials.gov/study/NCT03921385"
+    },
+    {
+      "id": "NCT06571539",
+      "title": "Augmented Reality-Assisted Neurosurgical Drain Placement",
+      "status": "COMPLETED",
+      "primary_date": "2022-08-30",
+      "url": "https://clinicaltrials.gov/study/NCT06571539"
+    }
+  ]
+}

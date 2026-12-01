@@ -1,0 +1,2838 @@
+[
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT05269498",
+        "orgStudyIdInfo": {
+          "id": "CXmed_001"
+        },
+        "organization": {
+          "fullName": "cortEXplore GmbH",
+          "class": "INDUSTRY"
+        },
+        "briefTitle": "Navigation Support With Mixed Reality With CORTEXPLORER MED",
+        "officialTitle": "Navigation Support With Mixed Reality for Surgical Clipping of Cerebral Aneurysms in Adult Patients With CORTEXPLORER MED - a Pilot Stage, Exploratory, First in Human Clinical Investigation",
+        "acronym": "CXmed"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2023-09",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2022-06-08",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2023-06-01",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2023-06-01",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2022-02-25",
+        "studyFirstSubmitQcDate": "2022-03-07",
+        "studyFirstPostDateStruct": {
+          "date": "2022-03-08",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2023-09-06",
+        "lastUpdatePostDateStruct": {
+          "date": "2023-09-07",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "cortEXplore GmbH",
+          "class": "INDUSTRY"
+        },
+        "collaborators": [
+          {
+            "name": "Raffeiner GmbH",
+            "class": "INDUSTRY"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": true,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      },
+      "descriptionModule": {
+        "briefSummary": "During the last 15 years, neuronavigation has become an essential neurosurgical tool for pursuing minimal invasiveness and safety. One drawback of such devices is the fact, that the neurosurgeon has to look away from the surgical field onto a dedicated workstation screen. Additionally, the operator is required to transfer this information from the \"virtual\" environment of the navigation system to the real surgical field - whereas the real patient may be fixated and positioned differently compared to the visualization on the screen.\n\nMixed-reality may have the potential to support this, by merging data from the real environment with virtual information and vice-versa. In the context of surgical navigation, the main goal of mixed reality systems is to provide a real-time updated 3D virtual model of anatomical details, overlaid on the real surgical field. In this sense, the mixed reality is the process of enrichment of reality with additional virtual contents.\n\nThis clinical investigation aims at the collecting of clinical data about the mixed-reality supported planning, the registration accuracy and overall precision of the navigation system and the clinical outcome.",
+        "detailedDescription": "The CORTEXPLORER MED system is a platform that enables surgical navigation using radiological images of patients. The application software reads, formats and merges patient-specific multimodal images such as pre-surgical computed tomography (CT), magnetic resonance imaging (MRI, fMRI) as well as intraoperatively taken fluoroscopic scans. These digital representations of the patient are displayed on a computer screen from different anatomical perspectives (axial, sagittal, coronal, diagonal). Moreover, a 3D digital model can be computed based on the 2D imaging data. Before the operation, the surgeon can create, save, and simulate the course along one or more surgical trajectories. During surgery, the system tracks the position of specific surgical instruments in or on the patient's anatomy and continuously updates their position, which can be displayed on a computer screen or trough mixed reality glasses (Microsoft HoloLens).\n\nGenerally, this clinical investigation aims at the collecting of clinical data to indicate the difference between the planning of a neurosurgery without and with the mixed reality feature of CORTEXPLORER MED.\n\nAdditionally, clinical data is collected to indicate the difference between the planning of a surgery with the CORTEXPLORER MED and without the system (conventional approach for this indication).\n\nThe data from this pilot phase are used for the planning of a larger clinical investigation and for the overall clinical evaluation of the navigation system."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Cranial Aneurysm"
+        ],
+        "keywords": [
+          "Neuronavigation",
+          "Neurosurgery",
+          "Aneurysm",
+          "Surgical navigation"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "NA",
+          "interventionModel": "SINGLE_GROUP",
+          "primaryPurpose": "DIAGNOSTIC",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 15,
+          "type": "ACTUAL"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "CORTEXPLORER MED",
+            "type": "EXPERIMENTAL",
+            "description": "Mixed-reality assisted planning of aneurysm clipping with the optical navigation system CORTEXPLORER MED.",
+            "interventionNames": [
+              "Device: CORTEXPLORER MED"
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "CORTEXPLORER MED",
+            "description": "The CORTEXPLORER MED system is a platform that enables surgical navigation using real-time radiological images of patients. The application software formats patient-specific computed tomography or magnetic resonance images taken before surgery. These are displayed on the screen and through mixed reality from different perspectives (axial, sagittal, coronal, diagonal). Before surgery, the surgeon can then create, save and simulate the course along one or more surgical trajectories. As a visualization aid, the surgeon can also create and edit one or more 3D models of the anatomy. During surgery, the system tracks the position of specific surgical instruments in or on the patient's anatomy and continuously updates the position of the instruments on these images.",
+            "armGroupLabels": [
+              "CORTEXPLORER MED"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Estimated trajectory with mixed-reality (without projection of trajectory)",
+            "description": "Difference of angle and position of the estimated trajectory with mixed-reality support and without the projected trajectory compared to the pre-operatively defined trajectory.",
+            "timeFrame": "Day 0"
+          },
+          {
+            "measure": "Estimated trajectory without mixed-reality",
+            "description": "Difference of angle and position of the estimated trajectory without mixed reality support (conventional) compared to the pre-operatively defined trajectory.",
+            "timeFrame": "Day 0"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Estimated trajectory with mixed-reality (with projection of trajectory)",
+            "description": "Difference of angle and position of the estimated trajectory with mixed reality support and with the projected trajectory compared to the pre-operatively defined trajectory.",
+            "timeFrame": "Day 0"
+          },
+          {
+            "measure": "Estimated trajectory with navigation support (planning view)",
+            "description": "Difference of angle and position of the estimated trajectory with navigation support (planning view) compared to the pre-operatively defined trajectory.",
+            "timeFrame": "Day 0"
+          },
+          {
+            "measure": "Estimated trajectory with navigation support (navigation view)",
+            "description": "Difference of angle and position of the estimated trajectory with navigation support (navigation view) and with the projected trajectory compared to the pre-operatively defined trajectory.",
+            "timeFrame": "Day 0"
+          },
+          {
+            "measure": "Planning performance with CORTEXPLORER MED",
+            "description": "The distance to vessels and the distance from the cranial surface to the target of the post-surgical planning and the initial estimation of the trajectory (conventional approach).",
+            "timeFrame": "Day 0, Day 30"
+          },
+          {
+            "measure": "Registration accuracy",
+            "description": "The registration accuracy is measured with the navigation software in millimeters",
+            "timeFrame": "Day 0"
+          },
+          {
+            "measure": "Usability questionnaire",
+            "description": "Usability questionnaire related to the activities preparation, planning, navigation and post-processing \\[0 - 5\\]",
+            "timeFrame": "Day 0, Day 30"
+          },
+          {
+            "measure": "Degree of disability or limitation",
+            "description": "Degree of disability or limitation in the daily activities of patients after neurological interventions as measured with the Modified Rankin Scale",
+            "timeFrame": "Day 7"
+          },
+          {
+            "measure": "Intraoperative complications",
+            "description": "Severity and occurrence of seizures and bleedings and other intraoperative adverse events",
+            "timeFrame": "Day 0"
+          },
+          {
+            "measure": "Postoperative complications",
+            "description": "Severity and occurrence of seizures and bleedings and other postoperative adverse events.",
+            "timeFrame": "Day 1 to Day 7"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients of any gender in the age older or eqal 18 years\n* Patients who be informed of the nature of the clinical investigation and provide written informed consent\n* Patients with a cerebral aneurysm for which surgical clipping is indicated\n* Patients with a cerebral aneurysm where clipping is not routinely supported by navigation\n* Patients with current (not longer than 4 months) 3D image data of the brain\n\nExclusion Criteria:\n\n* Patients for whom required imaging is not available\n* Patients with ruptured cerebral aneurysm\n* Detained patients\n* Patients performing mandatory military service / community service\n* Patients who refuse to participate in the clinical investigation\n* Pregnant or nursing patients\n* Patients who are not able to sign the consent form\n* Patients who do not speak German\n* Patients who are taking part in any other clinical investigations",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "overallOfficials": [
+          {
+            "name": "Matthias Gmeiner, MD",
+            "affiliation": "Johannes-Kepler-University, Department of Neurosurgery",
+            "role": "PRINCIPAL_INVESTIGATOR"
+          }
+        ],
+        "locations": [
+          {
+            "facility": "Kepler Universit\u00e4tsklinikum",
+            "city": "Linz",
+            "state": "Upper Austria",
+            "zip": "4020",
+            "country": "Austria",
+            "geoPoint": {
+              "lat": 48.30639,
+              "lon": 14.28611
+            }
+          }
+        ]
+      },
+      "referencesModule": {
+        "seeAlsoLinks": [
+          {
+            "label": "Homepage of manufacturer",
+            "url": "http://www.cortexplore.com"
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "NO"
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D002532",
+            "term": "Intracranial Aneurysm"
+          },
+          {
+            "id": "D000783",
+            "term": "Aneurysm"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D020765",
+            "term": "Intracranial Arterial Diseases"
+          },
+          {
+            "id": "D002561",
+            "term": "Cerebrovascular Disorders"
+          },
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          },
+          {
+            "id": "D014652",
+            "term": "Vascular Diseases"
+          },
+          {
+            "id": "D002318",
+            "term": "Cardiovascular Diseases"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT06132139",
+        "orgStudyIdInfo": {
+          "id": "STUDY02002144"
+        },
+        "organization": {
+          "fullName": "Dartmouth-Hitchcock Medical Center",
+          "class": "OTHER"
+        },
+        "briefTitle": "VisAR Augmented Reality Navigation of Ventriculostomy",
+        "officialTitle": "VisAR Augmented Reality Navigation of Ventriculostomy"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2024-08",
+        "overallStatus": "UNKNOWN",
+        "lastKnownStatus": "NOT_YET_RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2024-10",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2025-05",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2025-05",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2023-09-21",
+        "studyFirstSubmitQcDate": "2023-11-09",
+        "studyFirstPostDateStruct": {
+          "date": "2023-11-15",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2024-08-06",
+        "lastUpdatePostDateStruct": {
+          "date": "2024-08-07",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Jennifer Hong",
+          "investigatorTitle": "Principal Investigator",
+          "investigatorAffiliation": "Dartmouth-Hitchcock Medical Center"
+        },
+        "leadSponsor": {
+          "name": "Dartmouth-Hitchcock Medical Center",
+          "class": "OTHER"
+        }
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      },
+      "descriptionModule": {
+        "briefSummary": "This study is intended to evaluate the feasibility of using VisAR augmented reality surgical navigation during placement of an external ventricular drain (EVD). The investigators are interested in confirming the design of the VisAR headset is compatible with this bedside procedure.",
+        "detailedDescription": "A secondary objective of this study is to compare the accuracy of freehand EVD navigation, the current standard of care, with VisAR augmented reality surgical navigation. The intent is to demonstrate the advantages to the patient by the use/application of this next generation navigation technology."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Obstructive Hydrocephalus",
+          "Subarachnoid Hemorrhage",
+          "Brain Trauma"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "OTHER",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 50,
+          "type": "ESTIMATED"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "VisAR Navigation",
+            "type": "EXPERIMENTAL",
+            "description": "Patients randomly assigned to this arm will have their EVD placed using VisAR navigation.",
+            "interventionNames": [
+              "Device: VisAR"
+            ]
+          },
+          {
+            "label": "Freehand Navigation",
+            "type": "NO_INTERVENTION",
+            "description": "Patients randomly assigned to this arm will have their EVD placed using freehand navigation, the typical standard of care."
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "VisAR",
+            "description": "The study device is a Microsoft HoloLens which uses Novarad's proprietary software and is collectively known as VisAR.",
+            "armGroupLabels": [
+              "VisAR Navigation"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Determining navigation system accuracy based on anatomical location and Kakarla scoring system.",
+            "description": "The accuracy of VisAR in placement of EVDs primary assessment will be graded based on the anatomical location of the EVD, known as the Kakarla scoring system. The Kakarla scoring system has 3 grades of accuracy of placement based on the location of the catheter tip.",
+            "timeFrame": "During surgery"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult patients, 18 years and older, determined to need an external ventricular drain (EVD) or ventriculostomy catheter by the attending neurosurgeon secondary to a variety of pathologies, including obstructive hydrocephalus, trauma and subarachnoid hemorrhage.\n\nExclusion Criteria:\n\n* Patients less than 18 years of age.\n* Pregnant women.\n* Prisoners.",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "centralContacts": [
+          {
+            "name": "Beverly Allen, B.S.",
+            "role": "CONTACT",
+            "phone": "603-653-9021",
+            "email": "beverly.a.allen@hitchcock.org"
+          }
+        ],
+        "overallOfficials": [
+          {
+            "name": "Jennifer Hong, M.D.",
+            "affiliation": "Dartmouth-Hitchcock Medical Center",
+            "role": "PRINCIPAL_INVESTIGATOR"
+          }
+        ]
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D006849",
+            "term": "Hydrocephalus"
+          },
+          {
+            "id": "D013345",
+            "term": "Subarachnoid Hemorrhage"
+          },
+          {
+            "id": "D000070642",
+            "term": "Brain Injuries, Traumatic"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          },
+          {
+            "id": "D020300",
+            "term": "Intracranial Hemorrhages"
+          },
+          {
+            "id": "D002561",
+            "term": "Cerebrovascular Disorders"
+          },
+          {
+            "id": "D014652",
+            "term": "Vascular Diseases"
+          },
+          {
+            "id": "D002318",
+            "term": "Cardiovascular Diseases"
+          },
+          {
+            "id": "D006470",
+            "term": "Hemorrhage"
+          },
+          {
+            "id": "D010335",
+            "term": "Pathologic Processes"
+          },
+          {
+            "id": "D013568",
+            "term": "Pathological Conditions, Signs and Symptoms"
+          },
+          {
+            "id": "D001930",
+            "term": "Brain Injuries"
+          },
+          {
+            "id": "D006259",
+            "term": "Craniocerebral Trauma"
+          },
+          {
+            "id": "D020196",
+            "term": "Trauma, Nervous System"
+          },
+          {
+            "id": "D014947",
+            "term": "Wounds and Injuries"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT06052124",
+        "orgStudyIdInfo": {
+          "id": "70606"
+        },
+        "organization": {
+          "fullName": "Stanford University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Augmented Reality for Subdural Drain Placement",
+        "officialTitle": "Merging Augmented Reality and Neuroimaging to Improve Patient Safety and Outcomes for Neurosurgical Procedures"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2023-09",
+        "overallStatus": "UNKNOWN",
+        "lastKnownStatus": "NOT_YET_RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2023-11",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2025-12",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2025-12",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2023-09-18",
+        "studyFirstSubmitQcDate": "2023-09-18",
+        "studyFirstPostDateStruct": {
+          "date": "2023-09-25",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2023-09-18",
+        "lastUpdatePostDateStruct": {
+          "date": "2023-09-25",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Vivek P. Buch",
+          "investigatorTitle": "Assistant Clinical Professor of Neurosurgery",
+          "investigatorAffiliation": "Stanford University"
+        },
+        "leadSponsor": {
+          "name": "Stanford University",
+          "class": "OTHER"
+        }
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": true,
+        "isUnapprovedDevice": true,
+        "isUsExport": false
+      },
+      "descriptionModule": {
+        "briefSummary": "This study involves using a augmented reality (AR) system to assist in the placement of a subdural evacuating portal system (SEPS). In the first part of the study, all participants will have skin marking of an AR-guided and non-AR-guided site to determine feasibility and method accuracy. In the second part, subjects will be randomized to AR-guided and non-AR-guided SEPS placement to determine efficacy.",
+        "detailedDescription": "Chronic/subacute subdural hematoma (SDH) is one of the most common diseases encountered in neurosurgical practice. However, there is little consensus on first-line treatment. The SEPS was developed to implement a minimally invasive approach to drainage. New imaging technologies, such as augmented reality (AR) interfaces, can provide anatomical models and can help visualize hidden structures. The hope is that this study can give insight on whether AR-guidance can be used to improve SEPS placement, which can lead to higher volume drainage, greater symptomatic improvement, and decreased hospital stay."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Subdural Hematoma"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "SEQUENTIAL",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 100,
+          "type": "ESTIMATED"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "Pilot Usability (Part 1)",
+            "type": "EXPERIMENTAL",
+            "description": "Five patients will be enrolled to test whether the AR device functions appropriately, but no clinical decisions or changes to care will be determine by the AR device at this point.",
+            "interventionNames": [
+              "Device: Augmented Reality Device"
+            ]
+          },
+          {
+            "label": "AR Guided SEPS Placement (Part 2)",
+            "type": "EXPERIMENTAL",
+            "description": "AR guidance is used to place SEPS drain",
+            "interventionNames": [
+              "Device: Augmented Reality Device"
+            ]
+          },
+          {
+            "label": "Anatomical Guided SEPS Placement (Part 2)",
+            "type": "NO_INTERVENTION",
+            "description": "Standard of care, non AR guided SEPS drain placement"
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "Augmented Reality Device",
+            "description": "AR device will be used to determine where to place SEPS drain",
+            "armGroupLabels": [
+              "AR Guided SEPS Placement (Part 2)",
+              "Pilot Usability (Part 1)"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Mean accuracy (in mm) of SEPS placement",
+            "description": "Comparison of measurements obtained by standard of care surface measurements and placement using AR guidance, and post placement CT scans.",
+            "timeFrame": "Intra-procedural and up to 24 hours post procedure"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Change in size (mm) of subdural hematoma",
+            "description": "Radiographic measure of thickest hematoma volume in sagittal and coronal planes after subdural evacuation compared to pre-procedure imaging, assessed in the randomized AR-guided and non-AR-guided arms only.",
+            "timeFrame": "Pre-procedure and 24 hours after SEPS placement"
+          },
+          {
+            "measure": "Change in symptom score",
+            "description": "Composite measure, scaled from 0 (no symptoms) to 10 (severe symptoms), scored by clinician based overall impression of objective and subjective signs and symptoms including neurological strength exam, cognitive status, and patient self-reported symptomatic change, assessed in the randomized AR-guided and non-AR-guided arms only.",
+            "timeFrame": "Assess at 24 hours status post SEPS placement and again at 1 month"
+          },
+          {
+            "measure": "Length of hospital stay",
+            "description": "Number of days since procedure between SEPS placement and discharge from inpatient stay, assessed in the randomized AR-guided and non-AR-guided arms only.",
+            "timeFrame": "Approximately 2 to 5 days"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Unilateral or Bilateral subdural hematoma that is planned to be treated by SEPS\n\nExclusion Criteria\n\n* Unable to have CT scan\n* Pregnancy",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "maximumAge": "90 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "overallOfficials": [
+          {
+            "name": "Vivek P Buch, MD",
+            "affiliation": "Stanford University",
+            "role": "PRINCIPAL_INVESTIGATOR"
+          }
+        ],
+        "locations": [
+          {
+            "facility": "Stanford University Hospital",
+            "city": "Stanford",
+            "state": "California",
+            "zip": "94305",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 37.42411,
+              "lon": -122.16608
+            }
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "NO"
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D006408",
+            "term": "Hematoma, Subdural"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D020198",
+            "term": "Intracranial Hemorrhage, Traumatic"
+          },
+          {
+            "id": "D020300",
+            "term": "Intracranial Hemorrhages"
+          },
+          {
+            "id": "D002561",
+            "term": "Cerebrovascular Disorders"
+          },
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          },
+          {
+            "id": "D006259",
+            "term": "Craniocerebral Trauma"
+          },
+          {
+            "id": "D020196",
+            "term": "Trauma, Nervous System"
+          },
+          {
+            "id": "D014652",
+            "term": "Vascular Diseases"
+          },
+          {
+            "id": "D002318",
+            "term": "Cardiovascular Diseases"
+          },
+          {
+            "id": "D006406",
+            "term": "Hematoma"
+          },
+          {
+            "id": "D006470",
+            "term": "Hemorrhage"
+          },
+          {
+            "id": "D010335",
+            "term": "Pathologic Processes"
+          },
+          {
+            "id": "D013568",
+            "term": "Pathological Conditions, Signs and Symptoms"
+          },
+          {
+            "id": "D014947",
+            "term": "Wounds and Injuries"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT03921385",
+        "orgStudyIdInfo": {
+          "id": "828346"
+        },
+        "organization": {
+          "fullName": "University of Pennsylvania",
+          "class": "OTHER"
+        },
+        "briefTitle": "Augmented Reality Enhanced Surgery: Use of Holographic Technology in Cranial and Spinal Surgery",
+        "officialTitle": "Augmented Reality Enhanced Surgery: Proof-of-concept Study for the Use of Holographic Technology in Cranial and Spinal Surgery",
+        "acronym": "ARinOR"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2023-02",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2018-02-22",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2019-01-18",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2022-07-14",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2018-02-23",
+        "studyFirstSubmitQcDate": "2019-04-16",
+        "studyFirstPostDateStruct": {
+          "date": "2019-04-19",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2023-02-21",
+        "lastUpdatePostDateStruct": {
+          "date": "2023-02-23",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "University of Pennsylvania",
+          "class": "OTHER"
+        }
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      },
+      "descriptionModule": {
+        "briefSummary": "* To demonstrate the feasibility of integrating holographic technology as a heads-up display for navigated cranial and spinal neurosurgical procedures. This entails simply displaying the navigation screen currently used by Medtronic Stealth or Brainlab systems as a holographic image that can be positioned closer to the operative field.\n* To develop a systematic, efficient communication and registration process allowing holographic technology to be potentially utilized as a navigation tool in cranial and spinal neurosurgery. This entails developing software, optimizing connection parameters, and devising registration techniques incorporating line-of-sight fiducial markers to allow the holographic device to function as a navigation instrument."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Surgery"
+        ]
+      },
+      "designModule": {
+        "studyType": "OBSERVATIONAL",
+        "patientRegistry": false,
+        "designInfo": {
+          "observationalModel": "COHORT",
+          "timePerspective": "PROSPECTIVE"
+        },
+        "enrollmentInfo": {
+          "count": 32,
+          "type": "ACTUAL"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "Single cohort - navigated cranial and spine surgery",
+            "interventionNames": [
+              "Device: Augmented Reality Headset"
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "Augmented Reality Headset",
+            "description": "Patients undergoing navigated cranial or spine procedures will acquire standard of care clinical high-resolution imaging to be used for registration purposes intraoperatively. VGA output on the navigation machine will be utilized to project imaging information to the augmented reality headset. The holographic image will then be recorded to assess feasibility and ease of use.",
+            "armGroupLabels": [
+              "Single cohort - navigated cranial and spine surgery"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Assessment of holographic technology in the operating room using a feasibility scale ranging from 1-10",
+            "description": "To demonstrate the feasibility of integrating holographic technology as a heads-up display for navigated cranial and spinal neurosurgical procedures. This entails simply displaying the navigation screen currently used by Medtronic Stealth or Brainlab systems as a holographic image that can be positioned closer to the operative field.",
+            "timeFrame": "2 years"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* age \\>= 18\n* must be able to read and understand English, and sign the informed consent form\n\nExclusion Criteria:\n\n* emergent/emergency procedures\n* pediatric patients\n* pregnant patients\n* vulnerable populations",
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ],
+        "studyPopulation": "Any patient undergoing an elective cranial or spinal procedure at the University of Pennsylvania, Department of Neurosurgery.",
+        "samplingMethod": "NON_PROBABILITY_SAMPLE"
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "facility": "University of Pennsylvania Medical Center",
+            "city": "Philadelphia",
+            "state": "Pennsylvania",
+            "zip": "19101",
+            "country": "United States",
+            "geoPoint": {
+              "lat": 39.95238,
+              "lon": -75.16362
+            }
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "NO"
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT07468370",
+        "orgStudyIdInfo": {
+          "id": "24-653"
+        },
+        "organization": {
+          "fullName": "Brainlab AG",
+          "class": "INDUSTRY"
+        },
+        "briefTitle": "Real Time Craniotomy Planning Using Mixed Reality",
+        "officialTitle": "Investigation of Augmented Reality/Mixed Reality Viewer for Surgical Planning in Cranial Surgery"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-09",
+        "overallStatus": "NOT_YET_RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2026-10",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2027-06",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2027-06",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2026-03-03",
+        "studyFirstSubmitQcDate": "2026-03-11",
+        "studyFirstPostDateStruct": {
+          "date": "2026-03-12",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-09-30",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-10-05",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Brainlab AG",
+          "class": "INDUSTRY"
+        }
+      },
+      "oversightModule": {
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": true
+      },
+      "descriptionModule": {
+        "briefSummary": "This study is a prospective observational study designed to evaluate the effectiveness of Brainlab's Mixed Reality Viewer in enhancing the accuracy and efficiency of preoperative craniotomy planning. The study will be conducted at a single site with two enrollment groups. Group 1 has a target enrollment of 38 subjects. Group 2 has a target enrollment of 16 subjects. By observing the device's use during standard surgical procedures, we can accurately measure its impact on incision planning accuracy, time efficiency, and overall ease of use compared to traditional neuronavigation systems. This design allows for the collection of both quantitative and qualitative data, providing a robust assessment of the Mixed Reality Viewer's potential to enhance surgical outcome"
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Neurosurgery",
+          "Surgical Planning",
+          "Brain Tumor Adult",
+          "Craniotomy Tumor Removal Surgery"
+        ],
+        "keywords": [
+          "mixed reality",
+          "craniotomy planning",
+          "tumor localization"
+        ]
+      },
+      "designModule": {
+        "studyType": "OBSERVATIONAL",
+        "patientRegistry": false,
+        "designInfo": {
+          "observationalModel": "COHORT",
+          "timePerspective": "PROSPECTIVE"
+        },
+        "enrollmentInfo": {
+          "count": 54,
+          "type": "ESTIMATED"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "Brain Tumor Group",
+            "description": "Subjects with a brain tumor requiring surgical intervention and scheduled to undergo craniotomy where planning of incision and patient positioning is needed",
+            "interventionNames": [
+              "Device: Mixed Reality Glasses/Viewer"
+            ]
+          },
+          {
+            "label": "Survey Group",
+            "description": "Hospital personnel that will be operating or assisting in the craniotomy planning and positioning of subjects enrolled in the Brain Tumor Group and will complete a survey on their experience using the Mixed Reality Viewer",
+            "interventionNames": [
+              "Other: Survey using a questionnaire."
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "Mixed Reality Glasses/Viewer",
+            "description": "Mixed reality glasses with 3D viewer used to visualize cranitomy planning environment for incision planning and patient positioning",
+            "armGroupLabels": [
+              "Brain Tumor Group"
+            ]
+          },
+          {
+            "type": "OTHER",
+            "name": "Survey using a questionnaire.",
+            "description": "A survey will be completed by hospital personnel that use the mixed reality environment (glasse and viewer) to evaluate craniotomy planning for participants in the Brain Tumor Group",
+            "armGroupLabels": [
+              "Survey Group"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Quantitative Assessment of Incision Planning Accuracy",
+            "description": "Determine whether the Mixed Reality Viewer improves the accuracy of incision planning compared to standard neuronavigation. This will be measured by comparing the deviation between the planned and actual incision locations in both methods.",
+            "timeFrame": "During the craniotomy incision planning stage that starts when Neurosurgeon begins planning incision on pre-operative cranial planning software (typically the day before surgery) and ends when the incision has been planned in the OR before draping"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Quantitative Analysis of Incision Time",
+            "description": "Assess whether the use of the Mixed Reality Viewer leads to a reduction in the time taken to perform the incision, compared to the standard neuronavigation incision planning.",
+            "timeFrame": "From when the craniotomy incision planning begins in the OR and ends before draping the subject"
+          },
+          {
+            "measure": "Quantitative Analysis of Craniotomy Planning Time",
+            "description": "Evaluate if the Mixed Reality Viewer decreases the time required to plan the craniotomy compared to standard neuronavigation planning methods.",
+            "timeFrame": "From the time craniotomy planning begins in the OR and ends before draping the subject"
+          },
+          {
+            "measure": "Qualitative Assessment of Planning Ease Using NASA Task Load Index (TLX)",
+            "description": "Assess whether the Mixed Reality Viewer improves the ease and overall user experience of operative planning as compared to standard methods, using the NASA TLX survey tool for subjective workload assessment.",
+            "timeFrame": "From the start of using the Mixed Reality environment for craniotomy planning in the OR to the final plan before draping the subject"
+          },
+          {
+            "measure": "Quantitative Analysis of Overall Surgical Time",
+            "description": "Measure the overall time from the beginning of the surgical planning to the completion of the incision to determine if the Mixed Reality Viewer contributes to a more efficient surgical workflow.",
+            "timeFrame": "From the time craniotomy planning begins in the OR and ends before draping the subject"
+          },
+          {
+            "measure": "Qualitative Assessment of User Satisfaction",
+            "description": "Collect feedback from surgeons and surgical staff regarding their satisfaction with the Mixed Reality Viewer compared to standard methods, using structured interviews or surveys.",
+            "timeFrame": "through study completion, an average of 1 year"
+          },
+          {
+            "measure": "Evaluation of Device Safety",
+            "description": "Monitor and record any adverse events or complications associated with the use of the Mixed Reality Viewer during the surgical planning and execution phases.",
+            "timeFrame": "through study completion, an average of 1 year"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Brain Tumor Group Inclusion Criteria:\n\n* Diagnosis: Patients diagnosed with a brain tumor requiring surgical intervention.\n* Age: Adults aged 18 years and older.\n* Consent: Patients who are able to provide written informed consent and are willing to comply with study procedures.\n* Preoperative Imaging: Patients who have undergone standard of care preoperative imaging (e.g., MRI, CT) suitable for use with the Brainlab Mixed Reality Viewer.\n* Surgical Eligibility: Patients deemed eligible for craniotomy based on current clinical standards and the judgment of the attending neurosurgeon.\n\nBrain Tumor Group Exclusion Criteria:\n\n* Inability to Provide Informed Consent: Subject is unable to provide written informed consent due to cognitive impairment, language barriers, or other reasons that preclude them from understanding the study's requirements.\n* Emergency Surgery: Subject requires emergency craniotomy where there is insufficient time to perform preoperative planning with the Mixed Reality Viewer.\n* Concurrent Participation in Other Clinical Trials: Subject is currently enrolled in another clinical trial that could interfere with the results of this study or place additional burdens on the subject.\n* Unstable Clinical Condition: Subject has a medical condition that is unstable or severe enough to preclude safe participation in the study, as determined by the investigator (e.g., severe cardiac or respiratory conditions).\n\nSurvey Group Inclusion Criteria:\n\n* Hospital Personnel: Includes hospital personnel operating or assisting in the brain tumor resection surgeries where the study device is being utilized on an enrolled subject in the study. This includes the Investigators, Clinical Research Coordinator, OR Nurses, and Residents.\n* Age: Adults aged 18 years and older.\n* Consent: Hospital personnel who are able to provide written informed consent and are willing to complete the survey.\n\nSurvey Group Exclusion Criteria:\n\n* Inability to Provide Informed Consent: Hospital personnel is unable to provide written informed consent",
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ],
+        "studyPopulation": "Adult patients diagnosed with a brain tumor scheduled to undergo surgical intervention where craniotomy planning is needed to plan incision and patient positioning.",
+        "samplingMethod": "NON_PROBABILITY_SAMPLE"
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "facility": "Brigham and Women's Hospital, Inc.",
+            "city": "Boston",
+            "state": "Massachusetts",
+            "zip": "02115",
+            "country": "United States",
+            "contacts": [
+              {
+                "name": "Paramjai Sandhu",
+                "role": "CONTACT",
+                "phone": "617-632-3029",
+                "email": "psandhu2@bwh.harvard.edu"
+              }
+            ],
+            "geoPoint": {
+              "lat": 42.35843,
+              "lon": -71.05977
+            }
+          }
+        ]
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT06282224",
+        "orgStudyIdInfo": {
+          "id": "XMFHIIT-2023SL066"
+        },
+        "organization": {
+          "fullName": "The First Affiliated Hospital of Xiamen University",
+          "class": "OTHER"
+        },
+        "briefTitle": "Application of Augmented Reality Neuronavigation in Transnasal Endoscopic Skull Base Surgery",
+        "officialTitle": "Application of Augmented Reality Neuronavigation in Transnasal Endoscopic Skull Base Surgery"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2024-09",
+        "overallStatus": "UNKNOWN",
+        "lastKnownStatus": "RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2024-01-22",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2025-01-11",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2026-01-11",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2024-01-16",
+        "studyFirstSubmitQcDate": "2024-02-20",
+        "studyFirstPostDateStruct": {
+          "date": "2024-02-28",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2024-09-27",
+        "lastUpdatePostDateStruct": {
+          "date": "2024-10-01",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "The First Affiliated Hospital of Xiamen University",
+          "class": "OTHER"
+        }
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false,
+        "isUsExport": false
+      },
+      "descriptionModule": {
+        "briefSummary": "\"For lesions in the skull base, including meningiomas, chordomas and pituitary tumors, endoscopic surgery has replaced traditional microscopes as the mainstream procedure. Although neurosurgeons can enlarge the surgical area using a neuroendoscope, it does not provide any information on the morphology and location of anatomical structures beneath visible surfaces. Due to the complex anatomical relationships of adjacent structures in the skull base, lesions occurring here are often located deep within anatomy that is difficult to fully expose and remove with endoscopic surgery alone. Especially when dealing with larger tumors that surround major arteries and nerves, limited visibility at surface level can easily damage blood vessels or nerves causing complications such as bleeding during or after surgery, deformities or functional impairments. The purpose of this study is to explore how augmented reality (AR) technology can highlight important anatomical structures in a neuroendoscope's field of view to optimize surgical visibility beyond what is possible with just an endoscope alone. This will make it easier for surgeons to distinguish deeper anatomical structures and reduce intraoperative and postoperative complications associated with endoscopic surgery.\"",
+        "detailedDescription": "1\\. Research protocol The surgical AR neuroendoscopic system in this study mainly includes three core links: (1) virtual image or environmental modeling. AR systems use data derived from color or texture differences between anatomical structures in CT or MRI tomography, as well as whole-brain angiography, to complete a 3D reconstruction of a subsurface target in a computer. This process can also be done manually using the 3D-Slicer software. (2) Registration of virtual environment and real space. Registration technology is essential for AR systems, as it enables real-time tracking of anatomical structures in the endoscopic field of view. Registration can be done by a variety of means, such as the 3D Cartesian system, which is based on framing technology, which can determine the position and attitude of the imaging device, while also allowing the virtual environment to make rapid changes and register when the position changes in the real world. Or use frameless registration to register virtual match points with known anatomical landmarks in real space. (3) The final demand is to combine the virtual environment with the real environment to display technology. It can be divided into head-mounted display (HMD), enhanced external display, enhanced optical system, enhanced window display and image projection. Using HMDs to overlay virtual environments with video feeds from real environments (video perspective). Utilize a simple, stand-alone screen as an enhanced display to display virtual content on a video originating from a neuroendoscope.\n\nAfter the above links are successfully achieved, transnasal skull base surgery is performed using neuroendoscope with AR to achieve real-time tracking, accurately identify anatomical structures, and reduce the risk of neurovascular injury and complications in skull base surgery.\n\nSubjects: About 100 cases of neuroendoscopic skull base surgery performed in the Department of Neurosurgery of the First Affiliated Hospital of Xiamen University, regardless of gender and age.\n\nInclusion Criteria: 1. Patients undergoing transnasal endoscopic skull base surgery in our department. 2. Thin-slice head MRI and CTA scans were performed before surgery. Exclusion Criteria: 1. Patients without clear preoperative imaging data. 2. Patients who do not agree to receive AR fusion neuroendoscopic assistance. 3. Patients with incomplete medical records.\n\nIntervention: Participants were divided into two groups to undergo transnasal skull base surgery using common neuroendoscopy and neuroendoscopy infused with augmented reality technology and compared.\n\nEvaluation methods: The surgical effect was evaluated according to the patient's tumor size, pathological type, operation time, length of hospital stay, complications, and whether there was a history of pituitary surgery.\n\nEffectiveness evaluation indicators (primary efficacy index and secondary efficacy index):\n\nThe main efficacy indicators: duration of surgery, whether the augmented reality navigation was successfully established during the operation, whether the augmented reality navigation was accurate during the operation, the incidence of cerebrospinal fluid leakage during the operation, and the incidence of damage to important anatomical structures during the operation Secondary efficacy measures: endocrine improvement rate, visual field improvement rate, length of hospital stay, etc.\n\nStatistical methods: Chi-square test was used for counting data, t-test was used for measurement data, and SPSS software was used for data processing.\n\nParticipant participation time: one year after the patient is admitted to the hospital to be discharged.\n\nLocation: The First Affiliated Hospital of Xiamen University Hypothesis: Neuroendoscopy integrated with augmented reality technology can greatly promote intraoperative orientation and facilitate the surgeon's observation of correlation anatomy. Therefore, we hypothesize that neuroendoscopy with augmented reality technology can reduce surgical complications and improve surgical efficacy compared with traditional endoscopy.\n\nAll eligible subjects were randomly divided into two groups to undergo traditional nasal endoscopic surgery and endoscopic transnasal surgery with augmented reality technology, and relevant data were collected for statistical analysis after the surgery. None of the subjects were grouped before surgery. Traditional transnasal endoscopic surgery was used as the control group to evaluate the therapeutic effect of augmented reality endoscopy. Before the study was carried out, the research group had a comprehensive grasp of the factors such as the size of the cases requiring nasal surgery and the age and gender composition of the patients who needed to undergo nasal surgery in our hospital, established a good sampling framework, and strictly implemented stratified and proportional sampling, so as to avoid and reduce selective bias. The research team has done a good job of coordination and mobilization before the investigation, obtained the cooperation of the department and the relevant departments of the outpatient department, established a trust relationship with the patients, reduced the refusal of visits, thereby reducing the selectivity bias, and can improve the authenticity of the interviews and reduce the bias of information. Avoid and reduce refusals as much as possible. This study followed ethical principles throughout the process, obtained the trust and cooperation of patients, and avoided and reduced information bias. Responsible and communicative team members were selected as investigators to reduce information bias.\n\nThe duration of this study was from the time the patient was admitted to the hospital and the patient was discharged 1 month later, with an average of about 1 month. The follow-up time was 1 month, 3 months, 6 months and 1 year after surgery, respectively.\n\nThe main intervention method in this study was to use a neuroendoscope developed by the research group integrating augmented reality technology instead of traditional neuroendoscopy for transnasal skull base surgery.\n\nStudy endpoint: The study endpoint is reached if the study subject completes all phases of the study and follow-up according to the study protocol or withdraws the informed consent.\n\nSample size: A total of 100 cases of AR fusion neuroendoscopic transnasal skull base lesion surgery were completed in 3 years. The expected loss-to-follow/drop-out rate is less than 5%.\n\nStudy intervention: Transnasal skull base surgery using an augmented reality neuroendoscope developed by the research group instead of a traditional endoscope, which utilizes the hospital's existing Medtronic S7 navigation and Carl STORZ endoscope, and the safety of the above devices has been validated. The surgical instruments used to complete all cases are the same model of the same brand and the same operator, so as to avoid affecting the surgical process due to hardware reasons and manual operation. For each completed operation, the patient's relevant imaging information will be backed up, and the patient's case number will be recorded to prevent the loss of case information. The registration of intraoperative endoscope and AR was in accordance with the operating procedures, and after the registration was completed, the body surface markers were used to ensure the authenticity and accuracy of intraoperative AR images. At the time of discharge, all cases were informed of regular outpatient re-examination and postoperative follow-up. The case data is summarized once a month, and a special person is responsible for keeping the summary. The research team is cooperating and has rich experience in surgery. We have a professional operating room team to ensure the smooth progress of the operation. AR navigation may cause errors during the registration process, which should be operated in strict accordance with the navigation operation procedure, and in vitro navigation tests using body surface landmarks to reduce errors before performing surgery, and iCT registration should be used if necessary. In all cases, 4 CT scans of the head, 2 CT scans of the chest, 3 sMRI scans of the brain, 4 blood draws, and 1 bedside electrocardiogram were planned. If necessary, routine preoperative examinations such as color ultrasound and Holter electrocardiogram are performed. All surgical instruments are sterilized and packaged by the Supply Room of the First Affiliated Hospital of Xiamen University. All surgical equipment All of them are stored in a cool and dry place in the operating room of the First Affiliated Hospital of Xiamen University, and are adjusted and regularly maintained by professional engineers. The use of neuroendoscopy, neuronavigation and other devices is in accordance with the instructions and guidelines.\n\nMeasures to reduce bias: data and data collection should be as precise and precise as possible, and appropriate statistical methods should be selected.\n\nFollow-up and compliance: A total of 4 follow-up visits were performed at 1 month, 3 months, 6 months and 1 year after surgery. During the follow-up, CT/MRI of the head was taken, blood tests were taken, and endocrine functions such as thyroid and pituitary gland were checked. By establishing a relationship of trust with patients in advance, improving service attitude, optimizing the treatment process, strengthening preoperative and postoperative guidance, and reminding patients to review in a timely manner, patients can improve their compliance.\n\nStudy Intervention Commitment:\n\nUsing the existing Medtronic S7 navigation and Carl STORZ endoscope to develop AR technology, the use of all equipment follows the instructions and guidelines, and the whole process of the operation is videotaped, and the postoperative review is carried out by a special person to ensure the smooth implementation of the surgical process, all the doctor's orders and medications during the patient's stay in the hospital are supervised by a special person, and the influence of medical drugs and operations on the surgical results is excluded. Medical records and other medical documents are kept by the research team, and the patient review reminder and follow-up are carried out by the special person.\n\nSuspension of study intervention: If a large number of the following serious adverse reactions occur during the course of the study, the trial will be discontinued after the comprehensive decision of the investigator. (1) Severe cerebrospinal fluid rhinorrhea complications (2) Symptoms of periorbital bruising and hematoma in the eye, or severe vision loss, blurred vision and other manifestations. (3) Severe nasal bleeding, causing anemia or even shock, or nasal adhesions, which seriously affects nasal ventilation and sinus drainage. (4) Damage to large blood vessels and nerves, (5) Severe symptoms of endocrine disorders, (6) Severe cerebral edema or intracranial infection During the study interruption: carefully check the software and hardware problems of the endoscopy system, check the accuracy of the image output, and test the effectiveness of the software. Check whether there are any problems with the surgical conditions, surgical instruments and surgical team. and provide effective medical assistance to subjects who have adverse events. The relevant information of all subjects with adverse events was collected, including but not limited to: age, gender, time of consultation, image number, diagnosis, visual field, endocrine status, operation time, whether there was cavernous sinus hemorrhage during the operation, whether the tumor was completely resected, whether there was cerebrospinal fluid leakage, whether the augmented reality navigation was successfully established during the operation, whether the augmented reality navigation was accurate during the operation, the length of hospital stay, the postoperative visual field, and the endocrine situation.\n\nWithdraw/Withdraw from the Study Subject: The investigator may suspend or withdraw the study subject if the study subject has: (1) pregnancy (2) significant non-compliance with the study intervention (3) if there are clinical side effects, abnormal laboratory tests, or other clinical conditions that make continued participation in the study no longer in the best interest of the study subject (4) disease progression that necessitates discontinuation of the study intervention (5) the study subject meets the exclusion criteria (new or confirmed) (6) the study subject cannot receive the study intervention for a certain period of time (7) the study subject who signs the informed consent form, is randomized, but does not receive the study intervention will be replaced. Study subjects who have signed informed consent, randomized, received study intervention, and subsequently withdrawn will be or will not be replaced.\n\nLoss to follow-up: The follow-up period for this study is 1 year from the date of discharge of the patient, and can be considered lost to follow-up when the study subject stops the scheduled study follow-up, cannot complete the study-specified procedures, or the investigator cannot contact the study subject. The loss rate was reduced by recording a variety of contact information such as telephone number and email address during subject registration, arranging a special person in the research group to be responsible for reminding subjects to review and follow-up regularly, designing a stable population to facilitate follow-up, increasing sample size, and reducing the impact of loss to follow-up.\n\nObservation items and testing time points: During the subject screening period, ensure that each subject has an indication for surgery, and there are no contraindications to surgery. Random sampling, stratified sampling, and confidentiality of the results were kept to the subjects when grouping. During the intervention period, various examination indicators and imaging data were collected for the subjects before surgery, 3D modeling was used for preoperative planning, the accuracy of the 3D model was verified during the operation, and the surgical operation was performed with augmented reality endoscopy, and the examination results were collected after surgery to evaluate the surgical effect. During the follow-up period, telephone follow-up or face-to-face consultations were conducted at one month, three months, six months and one year after surgery to further evaluate the efficacy of surgery. Finally, the medical record data were summarized, and the efficacy of the augmented reality neuroendoscope developed by the research group was evaluated after statistical analysis.\n\nEfficacy Evaluation Criteria:\n\n1. Evaluation of surgical efficacy:\n\n   Effectiveness evaluation indicators: including but not limited to age, gender, time of consultation, image number, diagnosis, operation time, whether the tumor is completely resected, whether the augmented reality navigation is successfully established during the operation, whether the augmented reality navigation is accurate during the operation, and the length of hospitalization.\n\n   Safety evaluation: preoperative visual field, endocrine condition, intraoperative cavernous sinus hemorrhage, cerebrospinal fluid leakage, postoperative visual field, endocrine condition, etc.\n2. Comprehensive efficacy evaluation: postoperative patient satisfaction, operator satisfaction, etc.\n\nObservation of adverse events: Adverse events refer to a series of malignant events that may occur in patients during neuroendoscopic surgery, including but not limited to endoscopic burns, endoscopic mechanical injury, contamination caused by endoscope detachment, intraoperative neurovascular injury, intraoperative awakening and awareness, postoperative cerebrospinal fluid leakage, postoperative nursing negligence, etc.\n\nMonitoring of adverse events: mainly through manual monitoring, manual and electronic composite monitoring, and automatic monitoring system. The recording, handling and reporting of adverse events should follow the following principles: 1. Establish an adverse event reporting system. 2. Respond in time to reduce losses. 3. Treat fairly, focusing on the system rather than the individual. 4. Establish a mechanism for discussing errors. 5. Analyze feedback, share information, and enhance collaboration among researchers 6. Follow up and implement, strengthen management, and strengthen quality control of the research process 7. Continuous improvement, prevent recurrence, and continuously optimize the research process.\n\nQuality control and quality assurance of the study: 1. The surgical instruments used to complete the operation in all cases are the same model of the same brand, and the surgeon is the same person, so as to avoid affecting the surgical process due to hardware reasons and human operation. 2. For each completed operation, the patient's relevant imaging information will be backed up, and the patient's case number will be recorded to prevent the loss of case information. 3. The registration of the intraoperative endoscope and AR is in accordance with the operating procedures, and the body surface markers are used for examination after the registration is completed to ensure that the intraoperative AR images are true and accurate. 4. Inform all cases of regular outpatient review at the time of discharge, and maintain postoperative follow-up. 5. Summarize the case data once a month, and a special person is responsible for keeping the summary. 6. The department has a large number of surgeries, and there are a variety of cases for study.\n\nPre-assessment of project risk and risk disposal plan: All surgeries will be performed by professionals such as surgeons, with tacit cooperation with the research team, rich surgical experience, and a professional operating room team to ensure the smooth progress of the operation. Theoretically does not increase any risk to the subject. However, in the course of routine clinical diagnosis and treatment, once there is any discomfort, the professional doctors in the research group will give reasonable further treatment to the subjects.\n\nThe surgical instruments used to complete all cases are the same model of the same brand, and the surgeons are all the same person, so as to avoid affecting the surgical process due to hardware reasons and human operation.\n\nFor each completed operation, the patient-related imaging information will be backed up, and the patient's case number will be recorded to prevent the loss of case information.\n\nThe registration of intraoperative endoscope and AR was in accordance with the operating procedures, and after the registration was completed, the body surface markers were used to ensure the authenticity and accuracy of intraoperative AR images.\n\nAt the time of discharge, all cases were informed of regular outpatient re-examination and postoperative follow-up. The case data is summarized once a month, and a special person is responsible for keeping the summary.\n\nData security monitoring: Clinical research will develop a data security monitoring plan based on the size of the risk. All adverse events are recorded in detail, properly handled and tracked until properly resolved or the condition is stable, and the ethics committee, competent department, Sponsors and drug regulatory authorities report serious adverse events and unexpected events, etc., the principal investigator regularly conducts cumulative reviews of all adverse events, and holds investigator meetings to evaluate the risks and benefits of the study if necessary, double-blind trials can be urgently unblinded if necessary to ensure the safety and rights of subjects, independent data monitors will be arranged to monitor the study data for studies with greater than minimum risk, and independent data security supervision will be established for high-risk studies The committee monitors the accumulated safety data as well as the efficacy data to make recommendations on whether or not to proceed with the study.\n\nXIII. Statistical Processing Statistical analysis was performed using SPSS 22.0 software (SPSS Inc., Chicago, IL). Quantitative data were described as mean and range. Qualitative data are described by numbers, rates, and ratios. The normality of the data was tested using the Kolmogorov-Smirnov test. For continuous variables, if the data are normally distributed, the t-test was used for comparison between the two groups. If the data distribution is asymmetrical, the Mann-Whitney U test is used. The chi-square test was used for the analysis of discontinuous variables. The diagnostic performance of the CAC test was assessed by constructing receiver operating characteristic (ROC) curves and calculating the area under the curve (AUC). All statistical tests were bilateral, and significance was set to P \\< 0.05 and 95% CI.\n\n2\\. Research Objectives Main objectives: To explore the solution of integrating AR technology in the interface of neuroendoscopic view, and use this technology to complete transnasal and skull base surgery, which is difficult to perform endoscopic surgery alone Secondary objectives: To provide a reference for the development of new functions of neuroendoscopy."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Pituitary Neoplasms"
+        ],
+        "keywords": [
+          "augmented reality",
+          "Transnasal endoscopic surgery",
+          "applied research",
+          "basicranial tumor"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "NA",
+          "interventionModel": "SINGLE_GROUP",
+          "primaryPurpose": "DEVICE_FEASIBILITY",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 10,
+          "type": "ESTIMATED"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "surgery with AR-integrated endoscope",
+            "type": "EXPERIMENTAL",
+            "description": "Performing endoscopic transnasal skull base surgery with AR-integrated endoscope",
+            "interventionNames": [
+              "Device: Performing endoscopic transnasal skull base surgery with AR-integrated endoscope"
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "Performing endoscopic transnasal skull base surgery with AR-integrated endoscope",
+            "description": "To explore how to use augmented reality technology (AR) to highlight important anatomical structures in the neuroendoscopic field of view, optimize the endoscopic surgical field of view, make up for the shortage of simple endoscopic field of view, make it easier for surgeons to distinguish deep anatomical structures, and reduce the intraoperative and postoperative complications of transnasal endoscopic surgery.",
+            "armGroupLabels": [
+              "surgery with AR-integrated endoscope"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Postoperative Recovery of Transnasal Surgery",
+            "description": "Observe whether the preoperative symptoms (including endocrine abnormalities, impaired visual field, headache, etc.) were alleviated after surgery.",
+            "timeFrame": "at the time points of baseline\uff0c3 months, 6 months and 1 year after surgery"
+          },
+          {
+            "measure": "Postoperative complication",
+            "description": "Postoperative complication including cerebrospinal fluid leakage, significant neurovascular injury, visual impairment, endocrine disorders, nasal septum perforation and postoperative diabetes insipidus.",
+            "timeFrame": "at the time points of baseline\uff0c3 months, 6 months and 1 year after surgery"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria\uff1a\n\n* Patients who are suitable for Transnasal endoscopic surgery \u3002\n* Patients who have performed thin-layer head MRI and CTA scans before surgery.\n\nExclusion Criteria\uff1a\n\n* Patients without clear preoperative imaging data.\n* Patients who do not agree to receive the assistance of AR fusion neuroendoscopy.\n* Patients with incomplete medical records.",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "stdAges": [
+          "CHILD",
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "centralContacts": [
+          {
+            "name": "Hongwei Zhu, doctorate",
+            "role": "CONTACT",
+            "phone": "0086-137 9976 6506",
+            "email": "haiwubians@163.com"
+          }
+        ],
+        "overallOfficials": [
+          {
+            "name": "Hongwei Zhu, doctorate",
+            "affiliation": "The First Affiliated Hospital of Xiamen University",
+            "role": "STUDY_DIRECTOR"
+          }
+        ],
+        "locations": [
+          {
+            "facility": "The First Affiliated Hospital of Xiamen University",
+            "status": "RECRUITING",
+            "city": "Xiamen",
+            "state": "Fujian",
+            "country": "China",
+            "contacts": [
+              {
+                "name": "Hongwei Zhu, doctorate",
+                "role": "CONTACT",
+                "phone": "0086-137 9976 6506",
+                "email": "haiwubians@163.com"
+              }
+            ],
+            "geoPoint": {
+              "lat": 24.47979,
+              "lon": 118.08187
+            }
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "YES",
+        "infoTypes": [
+          "STUDY_PROTOCOL"
+        ],
+        "timeFrame": "Obtain data immediately after publication\uff0cindefinite duration",
+        "accessCriteria": "anyone"
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D010911",
+            "term": "Pituitary Neoplasms"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D004701",
+            "term": "Endocrine Gland Neoplasms"
+          },
+          {
+            "id": "D009371",
+            "term": "Neoplasms by Site"
+          },
+          {
+            "id": "D009369",
+            "term": "Neoplasms"
+          },
+          {
+            "id": "D007029",
+            "term": "Hypothalamic Neoplasms"
+          },
+          {
+            "id": "D015173",
+            "term": "Supratentorial Neoplasms"
+          },
+          {
+            "id": "D001932",
+            "term": "Brain Neoplasms"
+          },
+          {
+            "id": "D016543",
+            "term": "Central Nervous System Neoplasms"
+          },
+          {
+            "id": "D009423",
+            "term": "Nervous System Neoplasms"
+          },
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          },
+          {
+            "id": "D007027",
+            "term": "Hypothalamic Diseases"
+          },
+          {
+            "id": "D010900",
+            "term": "Pituitary Diseases"
+          },
+          {
+            "id": "D004700",
+            "term": "Endocrine System Diseases"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT05776706",
+        "orgStudyIdInfo": {
+          "id": "2204-094-1317"
+        },
+        "secondaryIdInfos": [
+          {
+            "id": "202012E08",
+            "type": "OTHER_GRANT",
+            "domain": "Korea Medical Device"
+          }
+        ],
+        "organization": {
+          "fullName": "Seoul National University Hospital",
+          "class": "OTHER"
+        },
+        "briefTitle": "Clinical Trial for the Validation of AR Based Neuronavigation System",
+        "officialTitle": "Exploratory Clinical Trial for the Evaluation of the Accuracy of Augmented Reality-Based Neuronavigation System"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-11",
+        "overallStatus": "RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2026-09-08",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2026-12-31",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2027-12-31",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2022-12-05",
+        "studyFirstSubmitQcDate": "2023-03-08",
+        "studyFirstPostDateStruct": {
+          "date": "2023-03-20",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-11-16",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-11-19",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Chul-Kee Park",
+          "investigatorTitle": "Professor",
+          "investigatorAffiliation": "Seoul National University Hospital"
+        },
+        "leadSponsor": {
+          "name": "Seoul National University Hospital",
+          "class": "OTHER"
+        }
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false,
+        "isUsExport": false
+      },
+      "descriptionModule": {
+        "briefSummary": "The goal of this clinical trial is to test augmented reality (AR) based neuronavigation system in surgeries for patients of brain neoplasm or cerebral vascular disease. The main questions it aims to answer are:\n\n\u2022 AR based neuronavigation system can achieve accuracy that is not inferior to conventional intraoperative navigation system.\n\nParticipants will participate the study after informed consent. When participants undergo surgery for their brain tumor, we will set up 2 types of neuronavigation, conventional navigation system and developed AR based neuronavigation system. Surgeon will plan and conduct surgery based on only conventional navigation system, but 3D errors at several selected points between two types of navigation will be measured and analyzed.",
+        "detailedDescription": "Being developed AR navigation were reported in our following papers:\n\n1. Dho YS, et al., Development of an inside-out augmented reality technique for neurosurgical navigation. Neurosurgical Focus. 2021 Aug 1;51(2):E21. (doi.org/10.3171/2021.5.FOCUS21184)\n2. Moon HC, et al., Navigation of frameless fixation for gamma knife radiosurgery using fixed augmented reality. Scientific Reports. 2022 Mar 16;12(1):1-0. (doi.org/10.3171/2021.5.FOCUS21184)\n\nThis study aims to evaluate the accuracy of anatomical localization of a newly developed augmented reality-based neurosurgery navigation. After 3-dimensional (3D) modeling of the brain of a patient with brain tumor or cerebral vascular disease through 3D image segmentation extraction and modeling, the Augmented Reality (AR)-based navigation developed by this research team can be used with a commercially available visualization device, such as iPad, iPhone, and Hololens2, to evaluate the accuracy.\n\nThe AR-based navigation obtained approval from the Ministry of Food and Drug Safety of Republic of Korea (class 2 medical device) in February 2022. Through this clinical tria that compare accuracy with existing conventional intraoperative neuronavigation system, we will evaluate whether it shows equivalent performance to replace the existing navigation."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Brain Neoplasms",
+          "Cerebral Aneurysm",
+          "Cerebral Arteriovenous Malformation",
+          "Navigation, Spatial"
+        ],
+        "keywords": [
+          "augmented reality",
+          "neuronavigation",
+          "brain neoplasms",
+          "cerebral arteriovenous malformation",
+          "cerebral aneurysm"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "NA",
+          "interventionModel": "SINGLE_GROUP",
+          "interventionModelDescription": "Patients who undergo craniotomy using navigation system for cerebral disease in a single institution",
+          "primaryPurpose": "OTHER",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 80,
+          "type": "ESTIMATED"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "Single arm",
+            "type": "EXPERIMENTAL",
+            "description": "We will set up 2 navigation systems, newly developed AR-based navigation and conventional navigation system, to surgeries of all participants.\n\nSurgeons will perform all surgical planning and operations with reference to the conventional navigation system. In this process, the errors of the existing navigation and the newly developed navigation will be measured and compared in 3D at several points, and the points are as follows:\n\n1. Fiducial markers\n2. Nasion\n3. Tumor's margin (anterior, posterior, superior, inferior)",
+            "interventionNames": [
+              "Device: AR-based navigation"
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "AR-based navigation",
+            "description": "Patient-specific 3D models are generated from preoperative CT using MEDIP PRO and displayed on a tablet (iPad) via MEDIP PRO AR, superimposed on the patient using markerless surface registration. Registration and TRE measurement are video-recorded for retrospective analysis of registration time. The device is used for accuracy evaluation only and does not guide any surgical step.",
+            "armGroupLabels": [
+              "Single arm"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Target Registration Error (TRE) of AR-based navigation at anatomical landmarks",
+            "description": "Linear distance (mm) between the landmark position displayed by MEDIP PRO AR and the actual position on the patient's skin/skull surface, measured directly with a ruler at three fixed landmarks per participant (right Kocher's point, left Kocher's point, glabella). Measured immediately after registration (pre-drape). Reported as mean \u00b1 SD or median (IQR) overall and per landmark.",
+            "timeFrame": "Intraoperative, immediately after AR registration before surgical draping on the day of surgery"
+          },
+          {
+            "measure": "Registration time of AR-based navigation",
+            "description": "Time (minutes, seconds) from AR software launch to completion of registration, determined by retrospective analysis of intraoperative video recording. Reported separately for manual and automatic registration.",
+            "timeFrame": "Intraoperative, on the day of surgery"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Post-drape TRE after QR marker-based registration restoration",
+            "description": "TRE (mm) at the same three landmarks measured after surgical draping and restoration of registration using QR markers attached to the skin.",
+            "timeFrame": "Intraoperative, immediately after draping, on the day of surgery"
+          },
+          {
+            "measure": "Incidence of registration drift after draping",
+            "description": "Proportion of landmarks showing visible displacement of the AR overlay of \u22657.5 mm after draping, assessed on a second tablet held in a fixed mount.",
+            "timeFrame": "Intraoperative, immediately after draping, on the day of surgery"
+          },
+          {
+            "measure": "Adverse events and device malfunctions",
+            "description": "Number and description of adverse events and device errors occurring during AR navigation application.",
+            "timeFrame": "Intraoperative through end of surgery, on the day of surgery"
+          },
+          {
+            "measure": "One-step processing time from CT acquisition to 3D model delivery (SNUH only)",
+            "description": "Total elapsed time from CT image receipt on the server to delivery of the 3D mesh to the tablet, including automatic segmentation, calculated from system log timestamps. Success of automatic segmentation (no manual correction required) is also recorded.",
+            "timeFrame": "Preoperative, within 24 hours before surgery"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Adults aged 18 years or older with a brain tumor or cerebrovascular disease who have undergone preoperative CT\n* Scheduled for surgical treatment of the brain tumor or cerebrovascular disease\n* Surgical position allowing exposure and measurement of bilateral Kocher's points and the glabella without significant head rotation\n\nExclusion Criteria:\n\n* Patient or legal representative does not consent to participation, including consent to intraoperative video recording\n* Anatomical deformity of the skull or facial region due to previous surgery or other causes that precludes identification of Kocher's points or the glabella\n* Emergency surgery\n* Surgical position (e.g., prone, lateral rotation of 90\u00b0 or more) that does not allow simultaneous exposure of bilateral Kocher's points and the glabella",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "centralContacts": [
+          {
+            "name": "Sun Mo Nam, MD",
+            "role": "CONTACT",
+            "phone": "+82020722357",
+            "email": "md.nsm.ns@gmail.com"
+          },
+          {
+            "name": "Chul-Kee Park, MD, PhD",
+            "role": "CONTACT",
+            "phone": "+82220720347",
+            "email": "nsckpark@snu.ac.kr"
+          }
+        ],
+        "locations": [
+          {
+            "facility": "Seoul National University Hospital",
+            "status": "NOT_YET_RECRUITING",
+            "city": "Seoul",
+            "state": "Seoul",
+            "zip": "03080",
+            "country": "South Korea",
+            "contacts": [
+              {
+                "name": "Sun Mo Nam, MD",
+                "role": "CONTACT",
+                "phone": "+821096713692",
+                "email": "md.nsm.ns@gmail.com"
+              },
+              {
+                "name": "Chul-Kee Park, MD, PhD",
+                "role": "CONTACT",
+                "phone": "+82220720347",
+                "email": "nsckpark@snu.ac.kr"
+              }
+            ],
+            "geoPoint": {
+              "lat": 37.566,
+              "lon": 126.9784
+            }
+          },
+          {
+            "facility": "Seoul National University Hospital",
+            "status": "RECRUITING",
+            "city": "Seoul",
+            "zip": "03080",
+            "country": "South Korea",
+            "contacts": [
+              {
+                "name": "Sun Mo Nam, MD",
+                "role": "CONTACT",
+                "phone": "8220722357",
+                "email": "md.nsm.ns@gmail.com"
+              },
+              {
+                "name": "Yun-Sik Dho, MD, PhD",
+                "role": "SUB_INVESTIGATOR"
+              }
+            ],
+            "geoPoint": {
+              "lat": 37.566,
+              "lon": 126.9784
+            }
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "NO"
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D001932",
+            "term": "Brain Neoplasms"
+          },
+          {
+            "id": "D002532",
+            "term": "Intracranial Aneurysm"
+          },
+          {
+            "id": "D002538",
+            "term": "Intracranial Arteriovenous Malformations"
+          },
+          {
+            "id": "D065854",
+            "term": "Spatial Navigation"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D016543",
+            "term": "Central Nervous System Neoplasms"
+          },
+          {
+            "id": "D009423",
+            "term": "Nervous System Neoplasms"
+          },
+          {
+            "id": "D009371",
+            "term": "Neoplasms by Site"
+          },
+          {
+            "id": "D009369",
+            "term": "Neoplasms"
+          },
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          },
+          {
+            "id": "D020765",
+            "term": "Intracranial Arterial Diseases"
+          },
+          {
+            "id": "D002561",
+            "term": "Cerebrovascular Disorders"
+          },
+          {
+            "id": "D000783",
+            "term": "Aneurysm"
+          },
+          {
+            "id": "D014652",
+            "term": "Vascular Diseases"
+          },
+          {
+            "id": "D002318",
+            "term": "Cardiovascular Diseases"
+          },
+          {
+            "id": "D020785",
+            "term": "Central Nervous System Vascular Malformations"
+          },
+          {
+            "id": "D009421",
+            "term": "Nervous System Malformations"
+          },
+          {
+            "id": "D001165",
+            "term": "Arteriovenous Malformations"
+          },
+          {
+            "id": "D054079",
+            "term": "Vascular Malformations"
+          },
+          {
+            "id": "D018376",
+            "term": "Cardiovascular Abnormalities"
+          },
+          {
+            "id": "D000013",
+            "term": "Congenital Abnormalities"
+          },
+          {
+            "id": "D009358",
+            "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+          },
+          {
+            "id": "D013037",
+            "term": "Spatial Behavior"
+          },
+          {
+            "id": "D001519",
+            "term": "Behavior"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT07711457",
+        "orgStudyIdInfo": {
+          "id": "202605074RINB"
+        },
+        "organization": {
+          "fullName": "National Taiwan University Hospital",
+          "class": "OTHER"
+        },
+        "briefTitle": "Application of Extended Reality (XR)-Assisted Computed Tomography (CT)-Guided Localization in Extracranial-intracranial (EC-IC) Bypass Surgery",
+        "officialTitle": "Application of Extended Reality (XR)-Assisted CT-Guided Localization in Extracranial-intracranial (EC-IC) Bypass Surgery"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2026-06",
+        "overallStatus": "RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2026-06-26",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2028-12-31",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2028-12-31",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2026-07-14",
+        "studyFirstSubmitQcDate": "2026-07-14",
+        "studyFirstPostDateStruct": {
+          "date": "2026-07-17",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2026-07-21",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-07-23",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "National Taiwan University Hospital",
+          "class": "OTHER"
+        }
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      },
+      "descriptionModule": {
+        "briefSummary": "This study will evaluate the application of a metaverse-based surgical simulation platform in extracranial-intracranial (EC-IC) bypass surgery. The study population will include patients with moyamoya disease or chronic cerebral ischemia who are scheduled to undergo EC-IC bypass surgery.\n\nBefore surgery, preoperative brain computed tomography images will be imported into the metaverse surgical simulation platform. During surgery, extended reality technology will be used to provide precise localization of the relevant vessels, including both the donor and recipient arteries.\n\nThe primary objective is to assess the localization accuracy of this platform. The study will also investigate whether this technology can facilitate a minimally invasive surgical approach and improve surgical safety."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Chronic Cerebral Ischemia",
+          "Moyamoya Disease",
+          "Bypass Surgery",
+          "Augmented Reality",
+          "Extended Reality (XR)"
+        ]
+      },
+      "designModule": {
+        "studyType": "OBSERVATIONAL",
+        "patientRegistry": false,
+        "designInfo": {
+          "observationalModel": "COHORT",
+          "timePerspective": "PROSPECTIVE"
+        },
+        "enrollmentInfo": {
+          "count": 30,
+          "type": "ESTIMATED"
+        }
+      },
+      "armsInterventionsModule": {
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "NTU OpVerse surgical simulation platform",
+            "description": "NTU OpVerse is a patient-specific metaverse-based surgical simulation and assistance platform developed through collaboration among National Taiwan University Hospital, National Taiwan University, and technology partners. The platform integrates medical-image processing, three-dimensional reconstruction, digital-twin technology, and extended reality, including virtual, augmented, and mixed-reality applications.\n\nPatient-specific computed tomography or magnetic resonance imaging data can be imported into the platform and reconstructed into interactive three-dimensional anatomical models. These models allow surgeons to visualize the spatial relationships among target lesions, blood vessels, organs, bones, and other relevant anatomical structures. Through an immersive extended-reality interface, surgeons can manipulate the reconstructed models, examine them from different perspectives, and conduct individualized preoperative planning and procedural simulation."
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Accuracy of XR-Assisted Superficial Temporal Artery Localization",
+            "description": "Accuracy will be assessed as the absolute distance, measured in millimeters, between the superficial temporal artery location marked using the XR-assisted surgical planning system and the actual superficial temporal artery location identified by vascular ultrasonography. The mean absolute distance error across participants will be reported.",
+            "timeFrame": "During preoperative surgical planning and intraoperative confirmation on the day of surgery."
+          },
+          {
+            "measure": "Accuracy of XR-Assisted Middle Cerebral Artery Recipient-Vessel Prediction",
+            "description": "Accuracy will be assessed as the absolute distance, measured in millimeters, between the anastomosis site predicted using the XR-assisted surgical planning system and the actual recipient-vessel anastomosis site selected intraoperatively. The mean absolute distance error across participants will be reported.",
+            "timeFrame": "From preoperative surgical planning to intraoperative selection of the recipient vessel on the day of surgery."
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "XR-Assisted STA Localization Time",
+            "description": "The time required to localize and mark the superficial temporal artery and middle cerebral artery using the XR-assisted system will be measured in minutes, from initiation of XR registration and localization to completion of skin marking.",
+            "timeFrame": "During preoperative preparation on the day of surgery."
+          },
+          {
+            "measure": "Time From Skin Incision to Identification of the Recipient Vessel",
+            "description": "The time from the initial skin incision to intraoperative identification of the middle cerebral artery recipient vessel selected for bypass will be measured in minutes.",
+            "timeFrame": "During the surgical procedure on the day of surgery."
+          },
+          {
+            "measure": "Total Operative Time",
+            "description": "Total operative time will be measured in minutes, from the initial skin incision to completion of skin closure.",
+            "timeFrame": "During the surgical procedure on the day of surgery."
+          },
+          {
+            "measure": "Skin-Incision Length",
+            "description": "The length of the final skin incision will be measured in centimeters after completion of the surgical procedure.",
+            "timeFrame": "At completion of skin closure on the day of surgery."
+          },
+          {
+            "measure": "Maximum Craniotomy Diameter",
+            "description": "The maximum diameter of the completed craniotomy will be measured in centimeters intraoperatively.",
+            "timeFrame": "During the surgical procedure on the day of surgery."
+          },
+          {
+            "measure": "Intraoperative Enlargement of the Planned Craniotomy",
+            "description": "The number and percentage of participants requiring intraoperative enlargement of the craniotomy beyond the preoperatively planned dimensions will be reported.",
+            "timeFrame": "During the surgical procedure on the day of surgery."
+          },
+          {
+            "measure": "Intraoperative Bypass Blood Flow",
+            "description": "Blood flow through the completed bypass will be measured in milliliters per minute using an intraoperative flow-measurement device after completion of the anastomosis.",
+            "timeFrame": "Immediately after completion of the bypass anastomosis on the day of surgery."
+          },
+          {
+            "measure": "Postoperative Ischemic Complications",
+            "description": "The number and percentage of participants experiencing a new postoperative cerebral ischemic event, including transient ischemic attack or ischemic stroke, will be reported. Events will be determined by neurological assessment and clinically indicated neuroimaging.",
+            "timeFrame": "From completion of surgery through 30 days after surgery."
+          },
+          {
+            "measure": "Postoperative Hemorrhagic Complications",
+            "description": "The number and percentage of participants experiencing a new postoperative intracranial hemorrhagic complication will be reported. Events will be determined by neurological assessment and postoperative neuroimaging",
+            "timeFrame": "From completion of surgery through 30 days after surgery."
+          },
+          {
+            "measure": "Change in Modified Rankin Scale Score",
+            "description": "The change in modified Rankin Scale score will be calculated as the postoperative score minus the preoperative baseline score. The modified Rankin Scale ranges from 0 to 6, with higher scores indicating greater disability.",
+            "timeFrame": "From baseline before surgery to 30 days after surgery."
+          },
+          {
+            "measure": "Length of Intensive Care Unit Stay",
+            "description": "The duration of postoperative intensive care unit stay will be measured in days, from admission to the intensive care unit after surgery to transfer out of the intensive care unit.",
+            "timeFrame": "From completion of surgery through discharge from the intensive care unit, up to 30 days after surgery."
+          },
+          {
+            "measure": "Total Length of Hospital Stay",
+            "description": "The total postoperative hospital stay will be measured in days, from the date of surgery to the date of hospital discharge.",
+            "timeFrame": "From the date of surgery through hospital discharge, up to 30 days after surgery."
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult patients diagnosed with ischemic moyamoya disease, moyamoya syndrome, or chronic intracranial internal carotid artery stenosis or occlusion (chronic ICA stenosis/occlusion).\n* Patients scheduled to undergo extracranial-intracranial bypass surgery (EC-IC bypass), including superficial temporal artery-middle cerebral artery bypass (STA-MCA bypass), superficial temporal artery trunk-interposition graft-middle cerebral artery bypass (STA trunk-graft-MCA bypass), or other cerebral revascularization procedures using the superficial temporal artery or another branch of the external carotid artery system (STA/ECA system) as the donor blood supply.\n\nExclusion Criteria:\n\n* Presence of a contraindication to computed tomography (CT) scanning.\n* Presence of a severe systemic illness that would prevent participation in subsequent study assessments, such as poorly controlled diabetes mellitus, active malignancy, or severe cardiac disease.\n* The need for emergency surgery without sufficient time to complete image-based modeling and registration.\n* Presence of scalp lesions, wounds, or anatomical deformities that prevent reliable surface registration.\n* The XR registration result is considered unreliable by the research team and may potentially compromise surgical safety.",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "maximumAge": "85 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ],
+        "studyPopulation": "The study population will include adult patients diagnosed with ischemic moyamoya disease, moyamoya syndrome, or chronic intracranial internal carotid artery stenosis or occlusion who are scheduled to undergo extracranial-intracranial bypass surgery. Eligible procedures include STA-MCA bypass, STA trunk-graft-MCA bypass, and other cerebral revascularization procedures using the superficial temporal artery or another branch of the external carotid artery as the donor vessel. Patients requiring emergency surgery, those with contraindications to CT imaging, severe systemic illness precluding follow-up assessment, scalp conditions or anatomical deformities preventing surface registration, or unreliable XR registration that may compromise surgical safety will be excluded.",
+        "samplingMethod": "NON_PROBABILITY_SAMPLE"
+      },
+      "contactsLocationsModule": {
+        "centralContacts": [
+          {
+            "name": "Chiu Hao Hsu",
+            "role": "CONTACT",
+            "phone": "88623123456",
+            "phoneExt": "73234",
+            "email": "newmanhsu0814@gmail.com"
+          }
+        ],
+        "locations": [
+          {
+            "facility": "National Taiwan University Hospital",
+            "status": "RECRUITING",
+            "city": "Taipei",
+            "country": "Taiwan",
+            "geoPoint": {
+              "lat": 25.05306,
+              "lon": 121.52639
+            }
+          }
+        ]
+      },
+      "referencesModule": {
+        "references": [
+          {
+            "pmid": "41205868",
+            "type": "RESULT",
+            "citation": "Saemann A, de Wilde D, Guzman R, Soleman J, Greuter L. Augmented and Virtual Reality in Open Neurovascular Surgery: A Systematic Review of the Literature. World Neurosurg. 2026 Jan;205:124632. doi: 10.1016/j.wneu.2025.124632. Epub 2025 Nov 6."
+          },
+          {
+            "pmid": "41093253",
+            "type": "RESULT",
+            "citation": "Bhatia S, Huynh A, Shanahan RM, Kann MR, Gopakumar A, Sharma N, Kass NM, Hurt G, Basdeo R, Don N, Lang MJ, Biehl JT, Andrews EG. Optimizing the Workflow of Superficial Temporal Artery Mapping in Extracranial-Intracranial Bypass Surgery Using Mixed Reality: A Proof-of-Concept Study. World Neurosurg. 2025 Dec;204:124562. doi: 10.1016/j.wneu.2025.124562. Epub 2025 Oct 13."
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "UNDECIDED"
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D009072",
+            "term": "Moyamoya Disease"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D002340",
+            "term": "Carotid Artery Diseases"
+          },
+          {
+            "id": "D002561",
+            "term": "Cerebrovascular Disorders"
+          },
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          },
+          {
+            "id": "D002539",
+            "term": "Cerebral Arterial Diseases"
+          },
+          {
+            "id": "D020765",
+            "term": "Intracranial Arterial Diseases"
+          },
+          {
+            "id": "D001157",
+            "term": "Arterial Occlusive Diseases"
+          },
+          {
+            "id": "D014652",
+            "term": "Vascular Diseases"
+          },
+          {
+            "id": "D002318",
+            "term": "Cardiovascular Diseases"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT07042048",
+        "orgStudyIdInfo": {
+          "id": "25-168"
+        },
+        "organization": {
+          "fullName": "Cooper Norcross Health",
+          "class": "OTHER"
+        },
+        "briefTitle": "Placing External Ventricular Drains Using Assistive Augmented Reality or Image-Based Localization",
+        "officialTitle": "Placing External Ventricular Drains Using Assistive Augmented Reality or Image-Based Localization: A Randomized Controlled Clinical Trial (PEARL)",
+        "acronym": "PEARL"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2025-06",
+        "overallStatus": "NOT_YET_RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2025-07-01",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2025-12-31",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2026-03-31",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2025-06-17",
+        "studyFirstSubmitQcDate": "2025-06-25",
+        "studyFirstPostDateStruct": {
+          "date": "2025-06-27",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2025-06-25",
+        "lastUpdatePostDateStruct": {
+          "date": "2025-06-27",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "PRINCIPAL_INVESTIGATOR",
+          "investigatorFullName": "Corey Mossop",
+          "investigatorTitle": "Neurosurgeon",
+          "investigatorAffiliation": "Cooper Norcross Health"
+        },
+        "leadSponsor": {
+          "name": "Cooper Norcross Health",
+          "class": "OTHER"
+        }
+      },
+      "oversightModule": {
+        "oversightHasDmc": false,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      },
+      "descriptionModule": {
+        "briefSummary": "The goal of this clinical trial is to assess if EVD placement using augmented reality is non inferior to image-guidance systems for assistance in adult patients needing an EVD for spontaneous ICH with IVH or severe TBI. The main question it aims to answer is:\n\nCan EVDs be placed successfully with at least equal safety and efficacy using augmented reality devices in comparison to using standard image-guidance techniques?"
+      },
+      "conditionsModule": {
+        "conditions": [
+          "ICH - Intracerebral Hemorrhage",
+          "IVH- Intraventricular Hemorrhage",
+          "TBI Traumatic Brain Injury"
+        ],
+        "keywords": [
+          "EVD",
+          "Augmented Reality",
+          "TBI",
+          "ICH",
+          "Image Guidance"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "TREATMENT",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "whoMasked": [
+              "OUTCOMES_ASSESSOR"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 50,
+          "type": "ESTIMATED"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "Augmented Reality Assistance",
+            "type": "EXPERIMENTAL",
+            "description": "Placement of EVDs using augmented reality device",
+            "interventionNames": [
+              "Device: EVD placement - AR assisted"
+            ]
+          },
+          {
+            "label": "Stealth Image-guided assistance",
+            "type": "ACTIVE_COMPARATOR",
+            "description": "Placement of EVDs using Stealth image-guidance",
+            "interventionNames": [
+              "Device: EVD placement - image-guidance assisted"
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "EVD placement - image-guidance assisted",
+            "description": "During EVD placement, an image-guided noninvasive systems will be used to assist the operator for EVD catheter tip navigation through a burr hole opening. The use of image-guidance system occurs once during initial EVD placement in this trial.",
+            "armGroupLabels": [
+              "Stealth Image-guided assistance"
+            ]
+          },
+          {
+            "type": "DEVICE",
+            "name": "EVD placement - AR assisted",
+            "description": "During EVD placement, an AR system will be used to assist the operator for EVD catheter tip navigation through a burr hole opening. The use of AR occurs once during initial EVD placement in this trial.",
+            "armGroupLabels": [
+              "Augmented Reality Assistance"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Successful EVD catheter placement",
+            "description": "Post-procedural non-contrast head CT will be reviewed by masked assessor to evaluate success of EVD placement per the Kakarla grading system. This grading system classifies catheter positioning into three grades based on postoperative imaging. Grade 1 indicates optimal placement in the ipsilateral frontal horn or third ventricle for effective drainage. Grade 2 represents functional but non-ideal placement in the contralateral ventricle or non-eloquent cortex. Grade 3 denotes suboptimal placement in eloquent cortex or non-target spaces, potentially leading to complications. Thus, a higher score means a worse outcome.",
+            "timeFrame": "During procedure"
+          },
+          {
+            "measure": "rate of complication during placement",
+            "timeFrame": "During procedure"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "rate of catheter tip dispositions",
+            "timeFrame": "During procedure"
+          },
+          {
+            "measure": "number of passes for placement",
+            "timeFrame": "During procedure"
+          },
+          {
+            "measure": "rate of AR or Stealth overlay failures on first try",
+            "timeFrame": "During procedure"
+          },
+          {
+            "measure": "rate of EVD failure",
+            "timeFrame": "from placement to removal of EVD and assessed up to two weeks after"
+          },
+          {
+            "measure": "EVD dislodgment of occlusion",
+            "timeFrame": "from placement to removal of EVD and assessed up to two weeks after"
+          },
+          {
+            "measure": "rate of EVD replacement or revision",
+            "timeFrame": "During procedure"
+          },
+          {
+            "measure": "rate of EVD associated hemorrhage",
+            "timeFrame": "from placement to removal of EVD and assessed up to two weeks after"
+          },
+          {
+            "measure": "rate if EVD-associated infection",
+            "timeFrame": "from placement to removal of EVD and assessed up to two weeks after"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* adult patient at time of screening\n* diagnosis of spontaneous ICH with IVH with severe TBI\n* Meet one or more of the following clinical or radiographic criteria:\n\nTissue swelling on imaging Dysmorphic ventricles on imaging Midline shift \\>2mm on imaging Mass effect on imaging Evans Index \\<0.3 on imaging Glasgow Coma Scale 3-8\n\n* admitted to Cooper University Health\n* requires an EVD\n\nExclusion Criteria:\n\n* Other concomitant intracranial pathology (e.g., tumor, tumor-related edema/hemorrhage, congenital condition, etc.)\n* Concurrent participation in another research protocol for investigation of an experimental therapy\n* Known or suspected inability to adhere to study protocol or protocol requirements, as per the discretion of the investigator",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "centralContacts": [
+          {
+            "name": "Corey Mossop, MD",
+            "role": "CONTACT",
+            "phone": "856-342-2000",
+            "email": "mossop-corey@cooperhealth.edu"
+          }
+        ],
+        "locations": [
+          {
+            "facility": "Cooper University Health",
+            "city": "Camden",
+            "state": "New Jersey",
+            "zip": "08103",
+            "country": "United States",
+            "contacts": [
+              {
+                "name": "Corey Mossop, MD",
+                "role": "CONTACT",
+                "phone": "856-342-2000",
+                "email": "mossop-corey@cooperhealth.edu"
+              }
+            ],
+            "geoPoint": {
+              "lat": 39.92595,
+              "lon": -75.11962
+            }
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "UNDECIDED"
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D002543",
+            "term": "Cerebral Hemorrhage"
+          },
+          {
+            "id": "D000070642",
+            "term": "Brain Injuries, Traumatic"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D020300",
+            "term": "Intracranial Hemorrhages"
+          },
+          {
+            "id": "D002561",
+            "term": "Cerebrovascular Disorders"
+          },
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          },
+          {
+            "id": "D014652",
+            "term": "Vascular Diseases"
+          },
+          {
+            "id": "D002318",
+            "term": "Cardiovascular Diseases"
+          },
+          {
+            "id": "D006470",
+            "term": "Hemorrhage"
+          },
+          {
+            "id": "D010335",
+            "term": "Pathologic Processes"
+          },
+          {
+            "id": "D013568",
+            "term": "Pathological Conditions, Signs and Symptoms"
+          },
+          {
+            "id": "D001930",
+            "term": "Brain Injuries"
+          },
+          {
+            "id": "D006259",
+            "term": "Craniocerebral Trauma"
+          },
+          {
+            "id": "D020196",
+            "term": "Trauma, Nervous System"
+          },
+          {
+            "id": "D014947",
+            "term": "Wounds and Injuries"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT06516471",
+        "orgStudyIdInfo": {
+          "id": "B2024-192"
+        },
+        "organization": {
+          "fullName": "Shanghai Zhongshan Hospital",
+          "class": "OTHER"
+        },
+        "briefTitle": "The Evolution of Neuroendoscopy Guided by Head-mounted Mixed Reality Technique Navigation System in Neurosurgery",
+        "officialTitle": "The Evolution of Safety and Efficacy of Neuroendoscopy Guided by Head-mounted Mixed Reality Technique Navigation System for Tumor Resection in Pineal Region and Brainstem: A Prospective, Randomized, Parallel-controlled Clinical Study"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2024-07",
+        "overallStatus": "NOT_YET_RECRUITING",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2024-07",
+          "type": "ESTIMATED"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2026-12",
+          "type": "ESTIMATED"
+        },
+        "completionDateStruct": {
+          "date": "2027-07",
+          "type": "ESTIMATED"
+        },
+        "studyFirstSubmitDate": "2024-06-21",
+        "studyFirstSubmitQcDate": "2024-07-22",
+        "studyFirstPostDateStruct": {
+          "date": "2024-07-24",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2024-07-22",
+        "lastUpdatePostDateStruct": {
+          "date": "2024-07-24",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Shanghai Zhongshan Hospital",
+          "class": "OTHER"
+        }
+      },
+      "oversightModule": {
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      },
+      "descriptionModule": {
+        "briefSummary": "The pineal region and brainstem tumors are located at the central position of the cranial cavity, surrounded by important neural structures and venous systems, leading to challenges in preoperative diagnosis, adding uncertainty and complexity to treatment. For a long time, surgical treatment of pineal region and brainstem tumors has been one of the most challenging areas in neurosurgery.\n\nWith the development of neuroendoscopy and virtual endoscopy technologies, how to convert complex three-dimensional bone, vascular, and neural images into virtual endoscopic images and how to combine virtual endoscopy with neuro-navigation for endoscopic skull base surgery to provide high-quality guidance images for surgery has become an urgent new research issue.\n\nThe project team plans to develop a neuroendoscopy combined with a wearable mixed reality glasses navigation system, integrating the advantages of wearable glasses and existing surgical navigation systems.\n\nThis study aims to evaluate the role of mixed reality navigation systems in improving total resection and reducing major complications in patients with pineal region and brainstem tumors, as well as shortening surgical times.",
+        "detailedDescription": "The pineal region and brainstem tumors are located at the central position of the cranial cavity, surrounded by important neural structures and venous systems. They contain many crucial neural functional nuclei, making surgical exposure and resection difficult. Furthermore, the tumors in this region exhibit complex and diverse pathological types, including mixed tumors, leading to challenges in preoperative diagnosis, adding uncertainty and complexity to treatment. Pineal region tumors commonly cause obstructive hydrocephalus, resulting in severe preoperative intracranial hypertension symptoms, further complicating surgical management. For a long time, surgical treatment of pineal region and brainstem tumors has been one of the most challenging areas in neurosurgery.\n\nWith the development of neuroendoscopy and virtual endoscopy technologies, how to convert complex three-dimensional bone, vascular, and neural images into virtual endoscopic images and how to combine virtual endoscopy with neuro-navigation for endoscopic skull base surgery to provide high-quality guidance images for surgery has become an urgent new research issue.\n\nThe project team plans to develop a neuroendoscopy combined with a wearable mixed reality glasses navigation system, integrating the advantages of wearable glasses and existing surgical navigation systems. While ensuring the accuracy of the navigation system, the team aims to fundamentally change the output method of the system, enabling the surgical navigation system to go beyond mere validation of effects and truly play a role of \"intuitive visual navigation.\" By holographically observing and tracking the relevant blood vessels and nerves in the patient's area, the team has achieved high-precision integration of virtual and real microanatomy structures, allowing for better and safer handling of deep-seated tumors under the endoscope. This study aims to evaluate the role of mixed reality navigation systems in improving total resection and reducing major complications in patients with pineal region and brainstem tumors, as well as shortening surgical times."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Pineal Tumor",
+          "Brainstem Tumor",
+          "Surgery"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "RANDOMIZED",
+          "interventionModel": "PARALLEL",
+          "primaryPurpose": "PREVENTION",
+          "maskingInfo": {
+            "masking": "SINGLE",
+            "whoMasked": [
+              "PARTICIPANT"
+            ]
+          }
+        },
+        "enrollmentInfo": {
+          "count": 40,
+          "type": "ESTIMATED"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "Mixed Reality Navigation System Group",
+            "type": "EXPERIMENTAL",
+            "description": "Patients will receive receive surgery guided by mixed reality technique navigation system.",
+            "interventionNames": [
+              "Device: Conventinal Navigation System Group"
+            ]
+          },
+          {
+            "label": "Conventinal Navigation System Group",
+            "type": "ACTIVE_COMPARATOR",
+            "description": "Patients will receive receive surgery guided by traditional navigation system.",
+            "interventionNames": [
+              "Device: Conventinal Navigation System Group"
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "Conventinal Navigation System Group",
+            "description": "The preoperative planned model is projected onto the endoscopic display area in 3D using a mixed reality headset, accurately matching the actual anatomical structure and tissue displayed under the patient's endoscope to guide surgical resection of tumors.",
+            "armGroupLabels": [
+              "Conventinal Navigation System Group",
+              "Mixed Reality Navigation System Group"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Surgical time",
+            "description": "From openning the dura mater to close it",
+            "timeFrame": "immedately after surgery"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Gross total resection rate",
+            "description": "Gross total was defined as 100% of tumor resection",
+            "timeFrame": "within 72 hours after surgery"
+          },
+          {
+            "measure": "The incidence of complications",
+            "description": "new cranial nerve dysfunction, secondary surgery",
+            "timeFrame": "within 1 month after surgery"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n1. Preoperative suspicion of pineal region and brainstem tumors;\n2. Age range from 18 to 70 years old;\n3. Preoperative neurological function was good, with KPS\\>70 points;\n4. Informed consent of patients and their families;\n\nExclusion Criteria:\n\n1. Recurrent pineal region and brainstem tumors, previously received radiation therapy;\n2. Combined with serious cardiovascular disease, other systemic malignancies, and other diseases;\n3. Participants who participate in clinical trials of other drugs or devices but fail to achieve the main research endpoint;\n4. The subjects are unable or unwilling to participate in this experiment\n5. Preoperative discussion considers that patients are unable to undergo neurosurgical endoscopic surgery and require the use of microscopy or other techniques to assist in tumor resection;",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "maximumAge": "70 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "centralContacts": [
+          {
+            "name": "Zeyang Li, M.D.",
+            "role": "CONTACT",
+            "email": "cqlizeyang@163.com"
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "YES",
+        "description": "Study protocol \uff0cCRF",
+        "infoTypes": [
+          "STUDY_PROTOCOL",
+          "SAP",
+          "CSR"
+        ],
+        "timeFrame": "When final results reported"
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D010871",
+            "term": "Pinealoma"
+          },
+          {
+            "id": "D020295",
+            "term": "Brain Stem Neoplasms"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D018302",
+            "term": "Neoplasms, Neuroepithelial"
+          },
+          {
+            "id": "D017599",
+            "term": "Neuroectodermal Tumors"
+          },
+          {
+            "id": "D009373",
+            "term": "Neoplasms, Germ Cell and Embryonal"
+          },
+          {
+            "id": "D009370",
+            "term": "Neoplasms by Histologic Type"
+          },
+          {
+            "id": "D009369",
+            "term": "Neoplasms"
+          },
+          {
+            "id": "D009375",
+            "term": "Neoplasms, Glandular and Epithelial"
+          },
+          {
+            "id": "D009380",
+            "term": "Neoplasms, Nerve Tissue"
+          },
+          {
+            "id": "D001932",
+            "term": "Brain Neoplasms"
+          },
+          {
+            "id": "D016543",
+            "term": "Central Nervous System Neoplasms"
+          },
+          {
+            "id": "D009423",
+            "term": "Nervous System Neoplasms"
+          },
+          {
+            "id": "D009371",
+            "term": "Neoplasms by Site"
+          },
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          },
+          {
+            "id": "D015192",
+            "term": "Infratentorial Neoplasms"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT06571539",
+        "orgStudyIdInfo": {
+          "id": "UZB-ARANED-1"
+        },
+        "organization": {
+          "fullName": "Universitair Ziekenhuis Brussel",
+          "class": "OTHER"
+        },
+        "briefTitle": "Augmented Reality-Assisted Neurosurgical Drain Placement",
+        "officialTitle": "High-accuracy Augmented Reality Guidance for Intracranial Drain Placement Using a Standalone Head-worn Navigation System",
+        "acronym": "ARANED"
+      },
+      "statusModule": {
+        "statusVerifiedDate": "2018-11",
+        "overallStatus": "COMPLETED",
+        "expandedAccessInfo": {
+          "hasExpandedAccess": false
+        },
+        "startDateStruct": {
+          "date": "2021-08-29",
+          "type": "ACTUAL"
+        },
+        "primaryCompletionDateStruct": {
+          "date": "2022-08-30",
+          "type": "ACTUAL"
+        },
+        "completionDateStruct": {
+          "date": "2023-08-30",
+          "type": "ACTUAL"
+        },
+        "studyFirstSubmitDate": "2024-07-31",
+        "studyFirstSubmitQcDate": "2024-08-22",
+        "studyFirstPostDateStruct": {
+          "date": "2024-08-26",
+          "type": "ACTUAL"
+        },
+        "lastUpdateSubmitDate": "2024-08-22",
+        "lastUpdatePostDateStruct": {
+          "date": "2024-08-26",
+          "type": "ACTUAL"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "responsibleParty": {
+          "type": "SPONSOR"
+        },
+        "leadSponsor": {
+          "name": "Universitair Ziekenhuis Brussel",
+          "class": "OTHER"
+        },
+        "collaborators": [
+          {
+            "name": "Vrije Universiteit Brussel",
+            "class": "OTHER"
+          },
+          {
+            "name": "Imec",
+            "class": "INDUSTRY"
+          },
+          {
+            "name": "Orsi Academy",
+            "class": "OTHER"
+          }
+        ]
+      },
+      "oversightModule": {
+        "oversightHasDmc": true,
+        "isFdaRegulatedDrug": false,
+        "isFdaRegulatedDevice": false
+      },
+      "descriptionModule": {
+        "briefSummary": "The goal of this clinical trial is to learn if high-accuracy augmented reality (AR) guidance for external ventricular drain (EVD) placement using a standalone head-worn navigation system can improve current shortcomings of freehand and image-guidance techniques. It will assess safety, feasibility and clinical performance. The main questions it aims to answer are:\n\n* Is the implementation of a standalone head-worn AR navigation system for EVD placement in critical care settings feasible and safe?\n* How does it compare to the conventional freehand technique in terms of EVD placement quality, complication rate and revision rate?\n\nResearchers will assess placement quality using the modified Kakarla scale, grading placement quality based on the position of the EVD tip on postoperative CT imaging. The amount of attempts, complications and revisions will be documented. The results of the AR-guided placements will be compared to a matched, non-concurrent freehand control group.\n\nParticipants will undergo AR-guided EVD placement in a critical care setting (i.e. the emergency room or intensive care unit).",
+        "detailedDescription": "External ventricular drain (EVD) placement is often performed using the freehand technique. In comparison to image-guided methods, this technique was identified as the primary risk factor of improper outcome, yielding optimal placement in only 70%. While conventional image guidance technologies introduce a distinct improvement in accuracy, these systems tend to be prohibitively large and lack mobility, restricting their use to the operating room. As such, their practical implementation in critical care settings is not always feasible due to time, availability, and cost constraints.\n\nThis study aims to address shortcomings in both conventional EVD placement and current image guidance technologies. To achieve this, first an AR headset-based navigation system was developed, providing high-accuracy inside-out infrared tracking and software features specifically focusing on EVD placement. Phantom studies were conducted, which proved successful, with a positive outcome of AR-guided EVD placement on phantom heads over the freehand technique. Given these results, the researchers aim to test the system in a clinical trial setting.\n\nGiven the additional layer of information on top of knowledge and experience regarding the freehand technique, it is hypothesized that AR guidance will result in an improved outcome, as was the case for conventional neuronavigation.\n\nThis study is a prospective clinical pilot study, with the goal to assess feasibility, safety and clinical performance of high-accuracy AR-guided EVD placement using a standalone head-worn navigation system in critical care settings at the Universitair Ziekenhuis Brussel over the course of one year. The outcome will be quantified using the modified Kakarla scale to assess EVD placement quality on postoperative CT imaging, as well as the amount of attempts, complications and revisions. The results of the AR-guided placements will be compared to a non-concurrent control group of matched (for quantity, intervention, performing surgeons and timeframe) freehand EVD placement cases that will be collected retrospectively.\n\nThe study protocol was approved by the Ethics Committee of the Universitair Ziekenhuis Brussel (ref. 2018/447) and validated by the Belgian Federal Agency of Medicines and Health Products (FAGG/AFMPS ref. 80M0764)."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Intracranial Hypertension"
+        ],
+        "keywords": [
+          "Augmented reality",
+          "Neuronavigation",
+          "Computer-assisted surgery",
+          "Ventricular drain placement",
+          "Ventriculostomy"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ],
+        "designInfo": {
+          "allocation": "NA",
+          "interventionModel": "SINGLE_GROUP",
+          "interventionModelDescription": "Prospective clinical pilot study with the goal to assess feasibility, safety and clinical performance of high-accuracy AR-guided EVD placement using a standalone head-worn navigation system in critical care settings at the Universitair Ziekenhuis Brussel over the course of one year.\n\nConsecutive sample (n=11) of adult patients requiring EVD placement, performed with AR guidance; compared to a matched (for quantity, intervention, performing surgeons, and timeframe), non-concurrent freehand control group (n=11, retrospective outcome analysis without active enrollment to receive study treatment).",
+          "primaryPurpose": "OTHER",
+          "maskingInfo": {
+            "masking": "NONE"
+          }
+        },
+        "enrollmentInfo": {
+          "count": 11,
+          "type": "ACTUAL"
+        }
+      },
+      "armsInterventionsModule": {
+        "armGroups": [
+          {
+            "label": "AR-assisted EVD placement",
+            "type": "EXPERIMENTAL",
+            "description": "External ventricular drain (EVD) placement using a standalone augmented reality (AR) headset equipped with high-accuracy inside-out infrared tracking and software addressing EVD placement.",
+            "interventionNames": [
+              "Device: AR-assisted EVD placement",
+              "Procedure: Freehand EVD placement"
+            ]
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DEVICE",
+            "name": "AR-assisted EVD placement",
+            "description": "Cfr. arm description",
+            "armGroupLabels": [
+              "AR-assisted EVD placement"
+            ]
+          },
+          {
+            "type": "PROCEDURE",
+            "name": "Freehand EVD placement",
+            "description": "External ventricular drain (EVD) placement using the conventional freehand technique. This intervention covers the matched, non-concurrent control group, retrospectively obtained without active enrollment to receive study treatment.",
+            "armGroupLabels": [
+              "AR-assisted EVD placement"
+            ]
+          }
+        ]
+      },
+      "outcomesModule": {
+        "primaryOutcomes": [
+          {
+            "measure": "Clinical EVD placement quality",
+            "description": "External ventricular drain (EVD) placement quality assessment using the modified Kakarla scale (mKS; with grades I (a and b), II and III), grading placement quality based on the EVD tip position (identified on the postoperative CT imaging) from optimal placement (mKS grade Ia) to poor or failed placement (mKS grade III).",
+            "timeFrame": "Within 24 hours after surgery"
+          }
+        ],
+        "secondaryOutcomes": [
+          {
+            "measure": "Required attempts",
+            "description": "The number of attempts required for successful ventricular puncture",
+            "timeFrame": "During surgery"
+          },
+          {
+            "measure": "Procedure-related complications",
+            "description": "The amount and type of complications related to the EVD placement procedure (e.g. hemorrhage, infection)",
+            "timeFrame": "Within 7 days after surgery"
+          },
+          {
+            "measure": "Revision rate",
+            "description": "The amount of revisions required in case of non-functional EVD placement",
+            "timeFrame": "Within 24 hours after surgery"
+          }
+        ],
+        "otherOutcomes": [
+          {
+            "measure": "Subjective technology experience",
+            "description": "All participating surgeons will be asked to complete a questionnaire gauging their subjective experience regarding the use of the system (likelihood of technology-acceptance cfr. UTAUT model, subjective ease-of-use, any discomforts)",
+            "timeFrame": "Within 7 days after inclusion of the last patient"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult patient\n* Indication for bedside EVD placement in a critical care setting (emergency room or intensive care unit) using a twistdrill\n* EVD placement as sole cranial intervention\n\nExclusion Criteria:\n\n* Other cranial intervention(s) expected within the first 24h after EVD placement\n* EVD placement in the OR using a craniotome and/or conventional neuronavigation",
+        "healthyVolunteers": false,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "facility": "Universitair Ziekenhuis Brussel",
+            "city": "Jette",
+            "zip": "1090",
+            "country": "Belgium",
+            "geoPoint": {
+              "lat": 50.87309,
+              "lon": 4.33419
+            }
+          }
+        ]
+      },
+      "ipdSharingStatementModule": {
+        "ipdSharing": "YES",
+        "description": "Deidentified participant data obtained through this study may be provided upon request to qualified researchers with academic interest in AR guidance for EVD placement. Approval of the request and execution of all applicable agreements are prerequisites to the sharing of data with the requesting party. For request approval and following investigator support, contact Dr. Frederick Van Gestel (frederick.vangestel@uzbrussel.be).",
+        "infoTypes": [
+          "STUDY_PROTOCOL",
+          "SAP",
+          "ICF"
+        ],
+        "timeFrame": "Data requests can be submitted after publication of a resulting manuscript. If approved, data will be made accessible for up to 12 months, with the possibility of extension considered on a case-by-case basis.",
+        "accessCriteria": "Requests for IPD access can be submitted by qualified researchers pursuing academic or independent scientific research on AR guidance for EVD placement. Following review of the proposed data use (through a research proposal and SAP), approval may be granted after which a data sharing agreement will be set up. For more information or to submit a request, please contact Dr. Frederick Van Gestel (frederick.vangestel@uzbrussel.be)."
+      }
+    },
+    "documentSection": {
+      "largeDocumentModule": {
+        "largeDocs": [
+          {
+            "typeAbbrev": "Prot_SAP",
+            "hasProtocol": true,
+            "hasSap": true,
+            "hasIcf": false,
+            "label": "Study Protocol and Statistical Analysis Plan",
+            "date": "2019-06-21",
+            "uploadDate": "2024-08-15T11:16",
+            "filename": "Prot_SAP_000.pdf",
+            "size": 879706
+          }
+        ]
+      }
+    },
+    "derivedSection": {
+      "miscInfoModule": {
+        "versionHolder": "2026-12-01"
+      },
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D019586",
+            "term": "Intracranial Hypertension"
+          }
+        ],
+        "ancestors": [
+          {
+            "id": "D001927",
+            "term": "Brain Diseases"
+          },
+          {
+            "id": "D002493",
+            "term": "Central Nervous System Diseases"
+          },
+          {
+            "id": "D009422",
+            "term": "Nervous System Diseases"
+          }
+        ]
+      }
+    },
+    "hasResults": false
+  }
+]

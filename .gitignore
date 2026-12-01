@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/raw/*.json.gz
+data/raw/*.xml
+dist/
+.openai/

@@ -1,0 +1,27 @@
+{
+  "retrieved_at_utc": "2026-12-01T19:18:11.742383+00:00",
+  "query": "NCT03921385[All Fields] OR NCT05269498[All Fields] OR NCT05776706[All Fields] OR NCT06052124[All Fields] OR NCT06132139[All Fields] OR NCT06282224[All Fields] OR NCT06516471[All Fields] OR NCT06571539[All Fields] OR NCT07042048[All Fields] OR NCT07468370[All Fields] OR NCT07711457[All Fields]",
+  "searched_trial_ids": [
+    "NCT03921385",
+    "NCT05269498",
+    "NCT05776706",
+    "NCT06052124",
+    "NCT06132139",
+    "NCT06282224",
+    "NCT06516471",
+    "NCT06571539",
+    "NCT07042048",
+    "NCT07468370",
+    "NCT07711457"
+  ],
+  "search_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=NCT03921385%5BAll+Fields%5D+OR+NCT05269498%5BAll+Fields%5D+OR+NCT05776706%5BAll+Fields%5D+OR+NCT06052124%5BAll+Fields%5D+OR+NCT06132139%5BAll+Fields%5D+OR+NCT06282224%5BAll+Fields%5D+OR+NCT06516471%5BAll+Fields%5D+OR+NCT06571539%5BAll+Fields%5D+OR+NCT07042048%5BAll+Fields%5D+OR+NCT07468370%5BAll+Fields%5D+OR+NCT07711457%5BAll+Fields%5D&retmode=json&retmax=1000&tool=RounakDasEvidenceBrief",
+  "search_count": 0,
+  "search_pmids": [],
+  "registry_reference_pmids": [
+    "41093253",
+    "41205868"
+  ],
+  "fetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41093253%2C41205868&retmode=xml&tool=RounakDasEvidenceBrief",
+  "search_sha256": "35aff02428a3ba8706759679a53585f9199ce7c8cf041b2524698f2b54f9d7d7",
+  "xml_sha256": "1bba1af2275559e6775dec1dc7f0187ebbdcf468730c9c52fe2e8fc7413c64d6"
+}

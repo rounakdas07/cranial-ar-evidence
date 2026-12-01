@@ -1,0 +1,7 @@
+{
+  "source": "ISRCTN XML API",
+  "query": "\"augmented reality\" OR \"mixed reality\" OR \"extended reality\" OR holographic OR neuronavigation",
+  "url": "https://www.isrctn.com/api/query/format/default?q=%22augmented+reality%22+OR+%22mixed+reality%22+OR+%22extended+reality%22+OR+holographic+OR+neuronavigation&limit=100",
+  "retrieved_at_utc": "2026-12-01T19:10:57.061283+00:00",
+  "sha256": "47d9266f33fa637682e2e98dc25ab451442854a5805bbbdf40dfc136eacd1f14"
+}
